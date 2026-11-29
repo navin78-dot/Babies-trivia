@@ -1,0 +1,106 @@
+{
+  "id": "smoke-and-mirrors",
+  "name": "Smoke and Mirrors",
+  "subject": "Magic and the circus",
+  "tagline": "Eleven questions on escape artists, ringmasters and a vanished Statue of Liberty, from a flying elephant to a trick that cost a man his life. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🎩",
+  "theme": {
+    "font": "Abril Fatface",
+    "accent": "#6D28D9",
+    "accent2": "#B45309",
+    "accentDark": "#C4B5FD",
+    "accent2Dark": "#FBBF24"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which escape artist, born Erik Weisz in Budapest, became the most famous magician in the world by freeing himself from handcuffs, straitjackets and a locked tank of water?",
+      "o": ["Harry Houdini", "Harry Blackstone", "Howard Thurston", "Dynamo"],
+      "a": 0,
+      "w": "Harry Houdini, who grew up in Appleton, Wisconsin, and took his stage name from the French magician Jean Eugène Robert-Houdin.",
+      "more": "His signature trick was the Water Torture Cell, in which he hung upside down in a glass tank, locked in, and escaped. He also campaigned against fake spiritualists and spent years exposing mediums who claimed to speak to the dead. He died on 31 October 1926, Halloween, of peritonitis after a ruptured appendix."
+    },
+    {
+      "d": "easy",
+      "q": "Which long-running Las Vegas magic double act pairs a tall, loud talker with a partner who almost never speaks on stage?",
+      "o": ["Penn & Teller", "Siegfried & Roy", "Abbott & Costello", "Flight of the Conchords"],
+      "a": 0,
+      "w": "Penn & Teller. Penn Jillette does the talking and Teller, who has legally changed his name to just Teller, stays silent.",
+      "more": "They met in the 1970s and have been performing together for about fifty years, mixing comedy with tricks that often reveal how a trick works. Their television show Fool Us invites other magicians to try to puzzle them. Teller has said that the silence started as a way to make his act different, and the two have been friends ever since."
+    },
+    {
+      "d": "easy",
+      "q": "Which American showman, whose circus billed itself as 'The Greatest Show on Earth', is the subject of a 2017 musical film starring Hugh Jackman?",
+      "o": ["P. T. Barnum", "Buffalo Bill", "John Ringling", "Walt Disney"],
+      "a": 0,
+      "w": "Phineas Taylor Barnum, who opened his American Museum in New York in the 1840s and launched his travelling circus in 1871.",
+      "more": "He brought the singer Jenny Lind, the 'Swedish Nightingale', to tour America, and displayed the African elephant Jumbo, who was bought from London Zoo in 1882 in a sale that outraged the British public. In 1881 he joined forces with his rival James Bailey to form Barnum & Bailey. Barnum is also credited with the line 'There's a sucker born every minute', though there is no proof he ever said it."
+    },
+    {
+      "d": "easy",
+      "q": "Which Canadian company, founded in 1984 by a group of street performers in Quebec, reinvented the circus with no animals, but acrobats, music and theatre?",
+      "o": ["Cirque du Soleil", "Moscow State Circus", "Big Apple Circus", "Ringling Bros."],
+      "a": 0,
+      "w": "Cirque du Soleil, French for 'circus of the sun', started by the stilt-walker Guy Laliberté and Gilles Ste-Croix in the town of Baie-Saint-Paul.",
+      "more": "It became a global entertainment giant, with permanent shows in Las Vegas such as Mystère, which opened in 1993, and O, a show staged in and over a vast pool, which opened in 1998. The company filed for bankruptcy protection in 2020 when the pandemic shut down its shows, and was later bought by its creditors. Laliberté, who made billions, once flew to the International Space Station as a tourist."
+    },
+    {
+      "d": "easy",
+      "q": "Which 1941 Disney film follows a baby circus elephant with enormous ears who learns to fly with the help of a mouse and a 'magic feather'?",
+      "o": ["Dumbo", "Bambi", "Pinocchio", "Fantasia"],
+      "a": 0,
+      "w": "Dumbo, one of Disney's shortest features, at about 64 minutes, and a rescue for the studio when it was short of money.",
+      "more": "His friend Timothy Q. Mouse convinces him the feather is what makes him fly, until Dumbo learns he can do it without it. The film contains the surreal 'Pink Elephants on Parade' sequence and a group of crows whose portrayal has been criticised in recent years. Tim Burton directed a live-action version in 2019."
+    },
+    {
+      "d": "medium",
+      "q": "Which magician made the Statue of Liberty 'vanish' on live television in 1983, and later appeared to walk through the Great Wall of China?",
+      "o": ["David Copperfield", "Criss Angel", "David Blaine", "Lance Burton"],
+      "a": 0,
+      "w": "David Copperfield, born David Seth Kotkin in New Jersey, whose television specials in the 1980s made him the most famous magician of his generation.",
+      "more": "In the Statue of Liberty trick, a curtain was raised in front of the monument, then dropped to reveal the empty space, while a live audience on Liberty Island watched. The Great Wall walk followed in 1986, and in 1992 he performed a flying routine. He has performed at the MGM Grand in Las Vegas for decades."
+    },
+    {
+      "d": "medium",
+      "q": "Which classic illusion, first staged in London in 1921 by P. T. Selbit, appears to cut an assistant in half inside a box?",
+      "o": ["Sawing a woman in half", "The Indian rope trick", "The levitation", "The metamorphosis"],
+      "a": 0,
+      "w": "Sawing a woman in half, a trick that Selbit unveiled at the Finsbury Park Empire and that the American magician Horace Goldin quickly took up, making it his own.",
+      "more": "Selbit's real name was Percy Thomas Tibbles, and he and Goldin fought over who had the rights. Goldin claimed to have developed the version that used a real saw and a more convincing finish. Almost every magician since has done a version of it, and the secret depends on a box with a hidden compartment and a second person."
+    },
+    {
+      "d": "medium",
+      "q": "Which private club in a Hollywood Victorian mansion, the headquarters of the Academy of Magical Arts, admits the public only as guests of its members?",
+      "o": ["The Magic Castle", "The Magic Circle", "The Hollywood Roosevelt", "The Chateau Marmont"],
+      "a": 0,
+      "w": "The Magic Castle, which opened in 1963 and was created by the brothers Milt and Bill Larsen, with Bill's wife, Irene.",
+      "more": "The mansion, built in 1909 for a banker, sits in the hills above Hollywood Boulevard. Members and guests must follow a strict dress code, and the club has a legend of a ghost named Irma who plays requests on its piano. The Magic Circle, its London counterpart, was founded in 1905 and has its own members-only theatre."
+    },
+    {
+      "d": "hard",
+      "q": "Which magician, who played a Chinese conjuror though he was really an American, was killed on stage in London in 1918 while performing the bullet catch?",
+      "o": ["Chung Ling Soo", "Ching Ling Foo", "Okito", "Harry Kellar"],
+      "a": 0,
+      "w": "Chung Ling Soo, the stage name of William Ellsworth Robinson, who was shot at the Wood Green Empire.",
+      "more": "He had built a career by imitating a real Chinese magician, Ching Ling Foo, and for years never spoke English in public. As he lay dying, he is said to have called out in English, 'Oh my God. Something's happened. Lower the curtain.' An inquest found that a build-up of residue in the barrel of the gun had let a real bullet through."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these events in order, earliest first.",
+      "o": ["Ringling Bros. and Barnum & Bailey combine their shows", "Siegfried & Roy begin their long-running Las Vegas show at the Mirage", "Roy Horn is attacked by a tiger on stage", "Ringling Bros. and Barnum & Bailey Circus closes"],
+      "w": "The shows combined in 1919, Siegfried & Roy opened at the Mirage in 1990, Roy was mauled in 2003 and the circus gave its final performance in 2017.",
+      "more": "The Ringling brothers bought Barnum & Bailey in 1907 and ran the two shows separately before joining them in 1919. Siegfried & Roy performed for thirteen years in Las Vegas until Roy was dragged from the stage by a white tiger called Montecore in October 2003, and the show never returned. The circus closed in May 2017 after 146 years, citing falling ticket sales and the decision to retire its elephants."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these stage magicians are real people? Select all that apply.",
+      "o": ["Doug Henning", "Lance Burton", "Dynamo", "Gob Bluth", "Alfred Borden", "Mysterio"],
+      "a": [0, 1, 2],
+      "w": "Doug Henning, Lance Burton and Dynamo are real. Gob Bluth, Alfred Borden and Mysterio are characters.",
+      "more": "Henning, a Canadian, starred in the 1974 Broadway show The Magic Show and wore flowing hair and rainbow clothes. Burton, from Kentucky, headlined for years in Las Vegas. Dynamo is the stage name of Steven Frayne from Bradford, England, whose street magic made him a star in the 2010s."
+    }
+  ]
+}
