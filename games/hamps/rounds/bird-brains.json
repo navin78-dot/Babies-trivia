@@ -1,0 +1,106 @@
+{
+  "id": "bird-brains",
+  "name": "Bird Brains",
+  "subject": "Birds",
+  "tagline": "Eleven questions on the feathered, from a peacock's train to a bird that was gone within a century of being discovered. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🦅",
+  "theme": {
+    "font": "Pacifico",
+    "accent": "#0369A1",
+    "accent2": "#D97706",
+    "accentDark": "#7DD3FC",
+    "accent2Dark": "#FCD34D"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which bird fans out a huge train of iridescent, eye-spotted feathers to attract a mate?",
+      "o": ["The peacock", "The pheasant", "The lyrebird", "The bird of paradise"],
+      "a": 0,
+      "w": "The peacock. Strictly, only the male is a peacock, the female is a peahen, and the species as a whole is the peafowl.",
+      "more": "The 'tail' is really elongated feathers on the bird's back, with around 200 of them, each marked with an eyespot, and the male sheds and regrows them every year. Studies suggest that peahens prefer males with more eyespots. The Indian peafowl is the national bird of India."
+    },
+    {
+      "d": "easy",
+      "q": "Which bird of prey, with a white head and tail on an adult, is the national bird of the United States?",
+      "o": ["The bald eagle", "The golden eagle", "The osprey", "The red-tailed hawk"],
+      "a": 0,
+      "w": "The bald eagle, which was placed on the Great Seal of the United States in 1782.",
+      "more": "'Bald' comes from an old English word meaning white, not hairless. Benjamin Franklin wrote to his daughter in 1784 that the eagle had 'bad moral character' and that the turkey was more respectable, though he never actually proposed it as the national bird. Pesticides such as DDT almost wiped out the species in the lower 48 states, and it was taken off the endangered list in 2007."
+    },
+    {
+      "d": "easy",
+      "q": "Which bird, known for the two-note call that gave it its name, lays its eggs in other birds' nests and leaves them to raise its chick?",
+      "o": ["The cuckoo", "The magpie", "The jay", "The starling"],
+      "a": 0,
+      "w": "The cuckoo, which is a brood parasite and lets other species do all the work of raising its young.",
+      "more": "A newly hatched cuckoo chick pushes the host's eggs out of the nest, so that it gets all of the food. Species such as the reed warbler end up feeding a chick several times their own size. The cuckoo's call also gave the cuckoo clock its name, which was first made in the Black Forest region of Germany."
+    },
+    {
+      "d": "easy",
+      "q": "Which bird, carrying an olive branch, is a symbol of peace, and was sent out by Noah in the Bible to find out whether the flood had gone?",
+      "o": ["The dove", "The swallow", "The heron", "The stork"],
+      "a": 0,
+      "w": "The dove, which returned with an olive leaf in its beak, the sign that the waters had gone down.",
+      "more": "In 1949 Pablo Picasso drew a dove for the poster of the World Peace Congress in Paris, and it has been a peace symbol ever since. Doves and pigeons belong to the same family, and the difference between the words is mostly a matter of size and habit. Pigeons were used to carry messages in wartime, and some were awarded a medal for it."
+    },
+    {
+      "d": "easy",
+      "q": "Which large water bird has a huge throat pouch under its bill, which it uses as a net to scoop up fish?",
+      "o": ["The pelican", "The heron", "The flamingo", "The cormorant"],
+      "a": 0,
+      "w": "The pelican. The pouch can hold several litres of water and fish, and the bird drains the water out before swallowing.",
+      "more": "Brown pelicans dive headfirst from the air to catch fish, whereas white pelicans work together to herd fish into shallow water. A medieval legend said that the mother pelican fed her young with blood from her own breast, so the bird became a symbol of Christian sacrifice. The largest species have wingspans of around three metres."
+    },
+    {
+      "d": "medium",
+      "q": "Magpies have a reputation for stealing shiny objects. What did a 2014 study from the University of Exeter find?",
+      "o": ["Magpies are wary of shiny objects and tend to avoid them", "Magpies prefer shiny objects to food", "Magpies collect shiny objects to decorate their nests", "Magpies steal only gold and silver"],
+      "a": 0,
+      "w": "The study found that the birds were wary of shiny objects and tended to leave them alone, so the reputation is a myth.",
+      "more": "The idea probably comes from folk tales and from Rossini's 1817 opera La gazza ladra, 'The Thieving Magpie', in which a servant girl is wrongly accused of stealing a silver spoon. Magpies are corvids, the crow family, and are among the few animals that recognise themselves in a mirror. Research on whether they steal at all has found little evidence."
+    },
+    {
+      "d": "medium",
+      "q": "Which flightless bird of Mauritius, a relative of the pigeon, was extinct within about a century of being discovered by Dutch sailors?",
+      "o": ["The dodo", "The great auk", "The moa", "The elephant bird"],
+      "a": 0,
+      "w": "The dodo, last reliably seen in the 1660s, which gave English the phrase 'dead as a dodo'.",
+      "more": "It had no fear of humans, as there had been no predators on the island, and the sailors, their dogs, pigs and rats took its eggs and destroyed its habitat. The skeletons were so scarce that scientists for a long time doubted that the bird had existed as depicted. A dodo appears in Lewis Carroll's Alice's Adventures in Wonderland, which helped make it famous."
+    },
+    {
+      "d": "medium",
+      "q": "Which red-breasted garden bird was voted Britain's unofficial national bird in a public poll in 2015?",
+      "o": ["The European robin", "The blue tit", "The blackbird", "The wren"],
+      "a": 0,
+      "w": "The European robin, which won the poll of more than 200,000 votes organised by a birdwatcher, David Lindo.",
+      "more": "The robin is associated with Christmas because Victorian postmen wore red tunics and were nicknamed 'robins', which put the bird on greetings cards. Robins are fiercely territorial and sing through the winter, including at night under streetlights. The American robin is a different bird, a thrush, named by homesick settlers who thought it resembled the English one."
+    },
+    {
+      "d": "hard",
+      "q": "Which seabird has the longest wingspan of any living bird, up to about 3.5 metres, and can glide for hours without flapping?",
+      "o": ["The wandering albatross", "The Andean condor", "The great white pelican", "The wedge-tailed eagle"],
+      "a": 0,
+      "w": "The wandering albatross, which spends most of its life over the Southern Ocean and comes ashore only to breed.",
+      "more": "A locking tendon in its shoulder lets it hold its wings out almost without effort, and the bird can circle Antarctica in a matter of weeks by riding the strong westerly winds. Coleridge's poem The Rime of the Ancient Mariner of 1798 gave English the phrase 'an albatross around your neck'. Many species are threatened by fishing lines."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these events in the history of birds and people in order, earliest first.",
+      "o": ["John James Audubon begins publishing The Birds of America", "Martha, the last passenger pigeon, dies at the Cincinnati Zoo", "Rachel Carson publishes Silent Spring", "DDT is banned in the United States"],
+      "w": "Audubon began publishing in 1827, Martha died in 1914, Silent Spring appeared in 1962 and DDT was banned in 1972.",
+      "more": "Passenger pigeons once flocked in their billions and darkened the sky, before hunting wiped them out in under a century. Audubon's book, with life-size plates, is among the most valuable printed books in the world. Carson's book, on the effects of pesticides on birds, helped start the American environmental movement."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these birds cannot fly? Select all that apply.",
+      "o": ["Emu", "Kakapo", "Cassowary", "Kingfisher", "Roadrunner", "Hoatzin"],
+      "a": [0, 1, 2],
+      "w": "The emu, the kakapo and the cassowary are all flightless. The kingfisher, roadrunner and hoatzin can all fly, though the last two are not good at it.",
+      "more": "The kakapo, a nocturnal parrot from New Zealand, is the only flightless parrot in the world and the heaviest of all parrots, and only a couple of hundred are left. The emu can run at around 50 kilometres an hour. The cassowary, from New Guinea and Australia, has a bony crest and a dagger-like claw, and is often called the most dangerous bird in the world."
+    }
+  ]
+}
