@@ -1,0 +1,106 @@
+{
+  "id": "go-west",
+  "name": "Go West",
+  "subject": "The Wild West",
+  "tagline": "Eleven questions on gunfighters, wagon trains and golden spikes, from thirty seconds in Tombstone to a hat called the Boss of the Plains. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🤠",
+  "theme": {
+    "font": "Rye",
+    "accent": "#9A3412",
+    "accent2": "#854D0E",
+    "accentDark": "#FDBA74",
+    "accent2Dark": "#FDE047"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "The 1881 gunfight at the O.K. Corral in the silver-mining town of Tombstone helped make which lawman a legend of the Wild West?",
+      "o": ["Wyatt Earp", "Wild Bill Hickok", "Pat Garrett", "Bat Masterson"],
+      "a": 0,
+      "w": "Wyatt Earp, who fought alongside his brothers Virgil and Morgan and the gambler Doc Holliday against a group of cowboys, the Clantons and McLaurys.",
+      "more": "The gunfight lasted about thirty seconds, left three of the cowboys dead, and took place in a vacant lot near the corral rather than inside it. Earp later worked as a gambler, a saloon owner and a prospector, and lived until 1929, long enough to see himself become a movie character. Hollywood has told the story many times, in films such as Gunfight at the O.K. Corral and Tombstone."
+    },
+    {
+      "d": "easy",
+      "q": "Which service of 1860 and 1861 sent mail by relays of riders on horseback across about 2,000 miles, from Missouri to California, in around ten days?",
+      "o": ["The Pony Express", "The Overland Stage", "Wells Fargo", "Western Union"],
+      "a": 0,
+      "w": "The Pony Express, which ran between St. Joseph, Missouri, and Sacramento, California, with riders changing horses at stations every ten to fifteen miles.",
+      "more": "The riders were meant to be young and light, and the company's ad, which may be apocryphal, asked for 'young, skinny, wiry fellows' who were willing to risk death daily. The service lasted only about eighteen months, because the telegraph reached California in October 1861 and made it obsolete. It never made money, but it became a symbol of the West."
+    },
+    {
+      "d": "easy",
+      "q": "Which roughly 2,000-mile route did hundreds of thousands of settlers follow in covered wagons from Missouri to the Pacific Northwest in the 1840s and 1850s?",
+      "o": ["The Oregon Trail", "The Santa Fe Trail", "The Chisholm Trail", "The Natchez Trace"],
+      "a": 0,
+      "w": "The Oregon Trail, which ran from towns on the Missouri River to the Willamette Valley, and took about five or six months on foot beside the wagons.",
+      "more": "Settlers walked most of the way to spare their oxen, and most of the deaths on the trail were from disease, such as cholera, and accidents, not from attacks. The wagons were rarely pulled by horses, and the covered wagons were usually called prairie schooners. Independence Rock in Wyoming, where travellers carved their names, was a landmark they hoped to reach by the Fourth of July."
+    },
+    {
+      "d": "easy",
+      "q": "Which young outlaw, said to have killed 21 men, though probably far fewer, was shot dead by Sheriff Pat Garrett in New Mexico in 1881?",
+      "o": ["Billy the Kid", "Jesse James", "Butch Cassidy", "Doc Holliday"],
+      "a": 0,
+      "w": "Billy the Kid, born Henry McCarty and also known as William H. Bonney, who was killed at Fort Sumner at about the age of 21.",
+      "more": "He became famous during the Lincoln County War, a feud between rival merchants in New Mexico, and escaped from jail by killing two guards. Garrett shot him in a darkened room at the home of a friend. Dozens of men later claimed to be the Kid, and the legend has been retold in books, films and songs ever since."
+    },
+    {
+      "d": "easy",
+      "q": "Which brand of wide-brimmed hat, created by a Philadelphia hatter in 1865 and nicknamed 'the Boss of the Plains', became the cowboy's trademark?",
+      "o": ["The Stetson", "The fedora", "The Akubra", "The Panama"],
+      "a": 0,
+      "w": "The Stetson, made by John B. Stetson, who reportedly designed the first one while camping out West.",
+      "more": "The wide brim shaded the sun and shed the rain, and its tall crown, which gave the style the name 'ten-gallon hat', has little to do with holding water. The name more likely comes from the Spanish word galón, meaning a braid trimming the hat. Stetson's company grew into the largest hat factory in the world."
+    },
+    {
+      "d": "medium",
+      "q": "Where was the 'golden spike' hammered into the track in May 1869 to join the first transcontinental railroad?",
+      "o": ["Promontory Summit, Utah", "Omaha, Nebraska", "Sacramento, California", "Cheyenne, Wyoming"],
+      "a": 0,
+      "w": "Promontory Summit, Utah, where the Union Pacific, building west, met the Central Pacific, building east.",
+      "more": "The line cut the journey from the East Coast to California from months to about a week. Thousands of Chinese labourers did much of the work on the Central Pacific, through the Sierra Nevada, and Irish immigrants and Civil War veterans built the Union Pacific. A telegraph operator sent a single word, 'Done', and bells rang across the country."
+    },
+    {
+      "d": "medium",
+      "q": "Which army officer and his 7th Cavalry were wiped out by Lakota and Cheyenne warriors at the Battle of the Little Bighorn in 1876?",
+      "o": ["George Armstrong Custer", "Philip Sheridan", "Nelson Miles", "William Tecumseh Sherman"],
+      "a": 0,
+      "w": "George Armstrong Custer, whose force of about 210 men was surrounded and killed in Montana, in what became known as 'Custer's Last Stand'.",
+      "more": "The Native American forces were led by chiefs including Sitting Bull and Crazy Horse and numbered in the thousands. It was the most famous victory by Plains Indians over the US Army, though the army defeated them within a couple of years and forced them onto reservations. Custer's body was found with a bullet wound, and he had been a Civil War general, promoted young."
+    },
+    {
+      "d": "medium",
+      "q": "Which sharpshooter, nicknamed 'Little Sure Shot' by Sitting Bull, became the star of Buffalo Bill's Wild West show?",
+      "o": ["Annie Oakley", "Calamity Jane", "Belle Starr", "Lillie Langtry"],
+      "a": 0,
+      "w": "Annie Oakley, born Phoebe Ann Mosey in Ohio, who could split a playing card edge-on from thirty paces.",
+      "more": "She joined Buffalo Bill's show in 1885 and toured with it for years, including a command performance for Queen Victoria. Her story inspired the 1946 musical Annie Get Your Gun, with songs by Irving Berlin. Free tickets punched with holes, like the cards she shot, were nicknamed 'Annie Oakleys'."
+    },
+    {
+      "d": "hard",
+      "q": "The word 'buckaroo' is an English version of which Spanish word for a cowboy?",
+      "o": ["Vaquero", "Gaucho", "Charro", "Bandido"],
+      "a": 0,
+      "w": "Vaquero, from the Spanish word vaca, meaning cow. American cowboys learned their trade from the Spanish and Mexican vaqueros.",
+      "more": "English picked up many cowboy words from Spanish, including ranch, rodeo, lasso, lariat, mustang and chaps. The cattle-herding traditions of the American West, from the saddle to the roundup, came from Spanish ranching in Mexico. The word buckaroo is still used in parts of the Great Basin, in Nevada, Oregon and Idaho."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these events in the settling of the American West in order, earliest first.",
+      "o": ["The Homestead Act offers free land to settlers", "The first Texas cattle are shipped by rail from Abilene, Kansas", "The Oklahoma Land Run opens former Native American land to settlement", "The Census Bureau declares the American frontier closed"],
+      "w": "The Homestead Act in 1862, the first Abilene cattle shipments in 1867, the Oklahoma Land Run in 1889 and the Census announcement in 1890.",
+      "more": "The Homestead Act gave 160 acres to anyone who would live on and farm the land for five years. Abilene was where Texas cattle drovers met the railroad, and the herds that came up the Chisholm Trail made the cowboy a national figure. The 1890 census reported that there was no longer a clear frontier line of settlement, and the historian Frederick Jackson Turner built a famous essay on the idea."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these were real people of the Old West? Select all that apply.",
+      "o": ["Doc Holliday", "Calamity Jane", "Wild Bill Hickok", "Rooster Cogburn", "The Lone Ranger", "Matt Dillon"],
+      "a": [0, 1, 2],
+      "w": "Doc Holliday, Calamity Jane and Wild Bill Hickok were real. Rooster Cogburn, the Lone Ranger and Matt Dillon are fictional.",
+      "more": "Holliday was a dentist from Georgia who turned to gambling after he contracted tuberculosis. Hickok was shot in the back of the head in a Deadwood saloon in 1876 while holding aces and eights, now called the 'dead man's hand', and Calamity Jane, whose real name was Martha Jane Cannary, is buried next to him. Rooster Cogburn is from the novel True Grit, and Matt Dillon is the marshal in the television series Gunsmoke."
+    }
+  ]
+}
