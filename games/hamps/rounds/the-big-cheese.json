@@ -31,7 +31,7 @@
     },
     {
       "d": "easy",
-      "q": "Which soft French cheese, with a white bloomy rind, takes its name from a region east of Paris?",
+      "q": "Which soft French cheese, with a pale, bloomy rind, takes its name from a region east of Paris?",
       "o": ["Brie", "Camembert", "Roquefort", "Comté"],
       "a": 0,
       "w": "Brie, which has been made in the Île-de-France region since the Middle Ages.",
@@ -39,7 +39,7 @@
     },
     {
       "d": "easy",
-      "q": "Which cheese takes its name from a village and a gorge in Somerset, England, where it was once left to mature in the caves?",
+      "q": "Which cheese takes its name from a village and a gorge in Somerset, where it was once left to mature in the caves?",
       "o": ["Cheddar", "Double Gloucester", "Red Leicester", "Wensleydale"],
       "a": 0,
       "w": "Cheddar, one of the most widely made cheeses in the world.",
@@ -47,7 +47,7 @@
     },
     {
       "d": "easy",
-      "q": "Which brined white cheese from Greece, made from sheep's milk, is crumbled over a traditional Greek salad?",
+      "q": "Which brined cheese from Greece, made from sheep's milk, is crumbled over a traditional Greek salad?",
       "o": ["Feta", "Halloumi", "Ricotta", "Manchego"],
       "a": 0,
       "w": "Feta, which is stored in salty brine and has a tangy flavour.",
@@ -71,7 +71,7 @@
     },
     {
       "d": "medium",
-      "q": "Which French cheese, according to legend created by a farmer's wife called Marie Harel during the French Revolution, is sold in a round wooden box?",
+      "q": "Which French cheese, according to legend created by a farmer's wife called Marie Harel in 1791, is sold in a round wooden box?",
       "o": ["Camembert", "Munster", "Pont-l'Évêque", "Livarot"],
       "a": 0,
       "w": "Camembert, which is made from cow's milk and has a white rind.",
