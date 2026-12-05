@@ -1,0 +1,106 @@
+{
+  "id": "the-big-cheese",
+  "name": "The Big Cheese",
+  "subject": "Cheese",
+  "tagline": "Eleven questions on curds, rinds and holes, from a king of cheeses to one that comes with live maggots. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🧀",
+  "theme": {
+    "font": "Lilita One",
+    "accent": "#B45309",
+    "accent2": "#A16207",
+    "accentDark": "#FCD34D",
+    "accent2Dark": "#FDE047"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which Swiss cheese, the one that cartoon mice always nibble, is famous for its large holes?",
+      "o": ["Emmental", "Gruyère", "Appenzeller", "Raclette"],
+      "a": 0,
+      "w": "Emmental, from the Emme valley near Bern, where wheels of the cheese can weigh as much as 100 kilograms.",
+      "more": "The holes, which cheesemakers call 'eyes', are formed by bubbles of carbon dioxide released by bacteria as the cheese ripens. A Swiss study in 2015 suggested that microscopic specks of hay in the milk help the process, which could explain why modern, cleaner dairies had been producing cheese with fewer holes. Cartoon cheese in the United States, with its holes, is nearly always Emmental, even if the wedge is labelled Swiss."
+    },
+    {
+      "d": "easy",
+      "q": "Which Italian cheese, called 'the king of cheeses', is aged for at least a year in huge wheels of about 40 kilograms and is grated over pasta?",
+      "o": ["Parmigiano-Reggiano", "Pecorino Romano", "Gorgonzola", "Asiago"],
+      "a": 0,
+      "w": "Parmigiano-Reggiano, made only in a small area of northern Italy around Parma, Reggio Emilia, Modena, Mantua and Bologna.",
+      "more": "Its name is protected under European law, and wheels are stamped with the dotted rind pattern as proof of origin. The cheese is so valuable that an Italian bank has accepted wheels as collateral for loans, and stores them in a vault. Many are aged for two years or more, which gives it the crunchy crystals that people notice."
+    },
+    {
+      "d": "easy",
+      "q": "Which soft French cheese, with a white bloomy rind, takes its name from a region east of Paris?",
+      "o": ["Brie", "Camembert", "Roquefort", "Comté"],
+      "a": 0,
+      "w": "Brie, which has been made in the Île-de-France region since the Middle Ages.",
+      "more": "The best-known versions are Brie de Meaux and Brie de Melun, named after towns in the region, and both are protected under French law. The white rind is a mould, Penicillium candidum, which is safe and edible. French kings were said to be fond of it, and it has long been served at the end of a meal."
+    },
+    {
+      "d": "easy",
+      "q": "Which cheese takes its name from a village and a gorge in Somerset, England, where it was once left to mature in the caves?",
+      "o": ["Cheddar", "Double Gloucester", "Red Leicester", "Wensleydale"],
+      "a": 0,
+      "w": "Cheddar, one of the most widely made cheeses in the world.",
+      "more": "The cheese gets its texture from 'cheddaring', in which slabs of curd are stacked and turned to squeeze out the whey. The earliest known record of it dates from 1170, when King Henry II bought thousands of kilograms of the cheese for his household. Today, most cheddar is made in countries far from Somerset, including the United States, Canada and Australia."
+    },
+    {
+      "d": "easy",
+      "q": "Which brined white cheese from Greece, made from sheep's milk, is crumbled over a traditional Greek salad?",
+      "o": ["Feta", "Halloumi", "Ricotta", "Manchego"],
+      "a": 0,
+      "w": "Feta, which is stored in salty brine and has a tangy flavour.",
+      "more": "The name is protected under European law, so only cheese made in Greece in the traditional way can be sold as feta in the EU. It must be made from sheep's milk, with up to thirty per cent goat's milk allowed. Greeks eat more cheese per person than almost anyone in the world, and most of it is feta."
+    },
+    {
+      "d": "medium",
+      "q": "Which Dutch cheese, traditionally a smooth ball, is sold in a red wax coating for export?",
+      "o": ["Edam", "Gouda", "Leerdammer", "Maasdam"],
+      "a": 0,
+      "w": "Edam, named after a town in North Holland, and traditionally mild, slightly salty and low in fat.",
+      "more": "The wax coating protects the cheese from spoiling, and Edam has a long shelf life, which made it a staple on Dutch merchant ships travelling to colonies in the 1600s and 1700s. It was among the most popular cheeses in the world at that time. Gouda, named after another Dutch town, is the cheese that is made in greater volume today."
+    },
+    {
+      "d": "medium",
+      "q": "Which blue cheese, made from sheep's milk and aged in the limestone caves of Mount Combalou, was the first cheese to win legal protection of its name, in 1925?",
+      "o": ["Roquefort", "Stilton", "Gorgonzola", "Danish Blue"],
+      "a": 0,
+      "w": "Roquefort, from the village of Roquefort-sur-Soulzon, whose caves have natural air currents that suit the mould.",
+      "more": "The blue veins come from Penicillium roqueforti, a mould that has traditionally been grown on loaves of rye bread. Legend says a shepherd left his lunch of bread and cheese in a cave and returned months later to find the cheese transformed. The French king Charles VI granted the villagers a monopoly on curing it in 1411."
+    },
+    {
+      "d": "medium",
+      "q": "Which French cheese, according to legend created by a farmer's wife called Marie Harel during the French Revolution, is sold in a round wooden box?",
+      "o": ["Camembert", "Munster", "Pont-l'Évêque", "Livarot"],
+      "a": 0,
+      "w": "Camembert, which is made from cow's milk and has a white rind.",
+      "more": "The story says Harel learned the recipe from a priest who was hiding from revolutionaries, though the cheese was probably being made in the area earlier. The wooden box, introduced in the late 1800s, let the cheese travel by train to Paris and then abroad. Because the box protected the cheese, it also helped Camembert become one of the best-known French cheeses of all."
+    },
+    {
+      "d": "hard",
+      "q": "Which Sardinian sheep's-milk cheese, illegal to sell in the European Union, is eaten with live fly larvae still wriggling inside?",
+      "o": ["Casu marzu", "Fiore Sardo", "Pecorino Romano", "Ricotta salata"],
+      "a": 0,
+      "w": "Casu marzu, whose name means 'rotten cheese' in Sardinian. The larvae of the cheese fly digest the fats and make the cheese soft and runny.",
+      "more": "It is made from a pecorino that is left outdoors so that flies can lay eggs in it. Diners are said to hold a hand over the cheese because the larvae can jump when disturbed. Guinness World Records once called it the most dangerous cheese in the world, and the practice is banned for health reasons but continues in rural Sardinia."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these cheese milestones in order, earliest first.",
+      "o": ["The earliest known cheesemaking, on pottery in what is now Poland", "A Brie wins a cheese contest at the Congress of Vienna", "James L. Kraft patents processed cheese", "Kraft Macaroni & Cheese goes on sale"],
+      "w": "Cheesemaking around 5500 BCE, the Congress of Vienna contest in 1815, Kraft's processed cheese patent in 1916 and Kraft Macaroni & Cheese in 1937.",
+      "more": "Chemists found traces of milk fat on pottery sieves in Poland, which suggest that Neolithic farmers were separating curds from whey. The Congress contest was said to be organised by the French diplomat Talleyrand, with Brie de Meaux voted the best. Kraft's Macaroni & Cheese dinner was a hit in the Depression, since a box fed a family for a few cents."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these cheeses are traditionally made with sheep's milk? Select all that apply.",
+      "o": ["Manchego", "Pecorino Romano", "Feta", "Gouda", "Cheddar", "Gruyère"],
+      "a": [0, 1, 2],
+      "w": "Manchego, Pecorino Romano and feta are sheep's-milk cheeses. Gouda, cheddar and Gruyère are made from cow's milk.",
+      "more": "Manchego comes from La Mancha, in Spain, the region of Don Quixote, and is made from the milk of the Manchega breed. The name Pecorino comes from the Italian word for sheep, pecora. Sheep's milk has more fat and protein than cow's milk, which makes it good for hard, long-aged cheeses."
+    }
+  ]
+}
