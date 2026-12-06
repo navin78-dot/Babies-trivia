@@ -1,0 +1,106 @@
+{
+  "id": "once-upon-a-time",
+  "name": "Once Upon a Time",
+  "subject": "Fairy tales and children's stories",
+  "tagline": "Eleven questions on glass slippers, huffing wolves and the brothers who wrote the stories down, from a girl in a red cloak to a puppet who tells lies. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "📖",
+  "theme": {
+    "font": "Almendra",
+    "accent": "#BE185D",
+    "accent2": "#6D28D9",
+    "accentDark": "#F9A8D4",
+    "accent2Dark": "#C4B5FD"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "In which fairy tale does a girl lose a glass slipper while running away from a ball at midnight?",
+      "o": ["Cinderella", "Rapunzel", "Beauty and the Beast", "Hansel and Gretel"],
+      "a": 0,
+      "w": "Cinderella, the girl who is made to work by her stepmother and stepsisters until her fairy godmother helps her to go to the ball.",
+      "more": "The oldest versions come from ancient Greece and from China, in a ninth-century tale about a girl named Ye Xian who loses a golden slipper. The glass slipper comes from the French writer Charles Perrault, who published his version in 1697. A popular theory says it was a mistranslation of a fur slipper, though scholars doubt it."
+    },
+    {
+      "d": "easy",
+      "q": "In which fairy tale does a girl in a red cloak walk through a wood to take food to her grandmother, and meets a wolf?",
+      "o": ["Little Red Riding Hood", "Goldilocks", "Snow White", "Gretel"],
+      "a": 0,
+      "w": "Little Red Riding Hood, which exists in several versions, with different endings.",
+      "more": "In Perrault's version of 1697, the wolf eats both the girl and her grandmother, and the story ends there, as a warning to young women about strangers. The Brothers Grimm added a huntsman who cuts them out of the wolf's stomach, which has become the best-known ending. The name 'Red Riding Hood' refers to the girl's hooded cloak."
+    },
+    {
+      "d": "easy",
+      "q": "In which traditional tale does a boy swap the family cow for a handful of magic beans, and climb a giant stalk to reach a giant's castle?",
+      "o": ["Jack and the Beanstalk", "Puss in Boots", "Tom Thumb", "Dick Whittington"],
+      "a": 0,
+      "w": "Jack and the Beanstalk, the story of a poor boy who climbs to a land in the sky and steals a goose that lays golden eggs.",
+      "more": "The giant's chant, 'Fee-fi-fo-fum, I smell the blood of an Englishman', is among the best-known lines in children's literature, and Shakespeare echoes it in King Lear. The story has been told in England for centuries and was first printed in 1734, with the version we know appearing in 1807. Scholars think similar tales may be thousands of years old."
+    },
+    {
+      "d": "easy",
+      "q": "Which fairy-tale intruder tries three bowls of porridge, three chairs and three beds in a house belonging to three bears?",
+      "o": ["Goldilocks", "Little Bo Peep", "Alice", "Dorothy"],
+      "a": 0,
+      "w": "Goldilocks, who finds that the smallest bowl, chair and bed are 'just right'.",
+      "more": "In the first printed version, in 1837 by the poet Robert Southey, the intruder was an ugly old woman and not a girl. She became a young girl with golden hair in later versions, and the bears became a family of father, mother and baby. The story's name for the character was not settled until the early 1900s."
+    },
+    {
+      "d": "easy",
+      "q": "In which tale does a wolf blow down houses of straw and sticks but cannot blow down a house of bricks?",
+      "o": ["The Three Little Pigs", "The Three Billy Goats Gruff", "The Gingerbread Man", "The Pied Piper"],
+      "a": 0,
+      "w": "The Three Little Pigs, whose third pig builds a house of bricks and outwits the wolf.",
+      "more": "The tale was printed in England in the 1840s, and its repeated refrain, 'I'll huff, and I'll puff, and I'll blow your house in', has become an everyday expression. The moral, that hard work and planning pay off, is the one most often drawn. Disney's 1933 cartoon version, with the song 'Who's Afraid of the Big Bad Wolf?', was a Depression-era hit."
+    },
+    {
+      "d": "medium",
+      "q": "Which Danish writer, born in Odense in 1805, wrote The Ugly Duckling, The Emperor's New Clothes and The Snow Queen?",
+      "o": ["Hans Christian Andersen", "Søren Kierkegaard", "Astrid Lindgren", "Roald Dahl"],
+      "a": 0,
+      "w": "Hans Christian Andersen, who published his first fairy tales in 1835 and wrote more than 150 of them.",
+      "more": "He came from a poor family, and travelled widely, hoping to be a famous writer, but his stories brought him fame. A bronze statue of his Little Mermaid sits on a rock in Copenhagen harbour, a gift from the brewer Carl Jacobsen in 1913. His birthday, 2 April, is celebrated as International Children's Book Day."
+    },
+    {
+      "d": "medium",
+      "q": "Which two German brothers, scholars of language, collected and published Children's and Household Tales in 1812, including Hansel and Gretel and Rumpelstiltskin?",
+      "o": ["The Brothers Grimm", "The Brothers Schlegel", "The Brothers Mann", "The Brothers Humboldt"],
+      "a": 0,
+      "w": "Jacob and Wilhelm Grimm, who gathered stories from friends and neighbours in the German state of Hesse.",
+      "more": "The first edition was aimed at scholars, with footnotes, and was not especially for children. After parents complained about its violence and sexual content, the brothers edited later editions, over seven decades, to make them gentler. Jacob also formulated Grimm's Law, a rule about how consonants change over time, and they began a German dictionary that took more than a century to finish."
+    },
+    {
+      "d": "medium",
+      "q": "Which nursery-rhyme character, who 'sat on a wall' and 'had a great fall', is usually drawn as an egg, although the rhyme never says so?",
+      "o": ["Humpty Dumpty", "Little Boy Blue", "Old King Cole", "Jack Horner"],
+      "a": 0,
+      "w": "Humpty Dumpty, whose original rhyme was probably a riddle with the answer 'an egg'.",
+      "more": "The rhyme was in print by 1797, and Lewis Carroll made the character an egg in Through the Looking-Glass in 1871, with illustrations by John Tenniel. A popular story that he was a cannon in the English Civil War was invented in the 1950s. 'Humpty Dumpty' was also a slang term for a short, clumsy person."
+    },
+    {
+      "d": "hard",
+      "q": "Which French writer published Tales of Mother Goose in 1697, including Puss in Boots, Bluebeard and Sleeping Beauty?",
+      "o": ["Charles Perrault", "Jean de La Fontaine", "Madame d'Aulnoy", "Alexandre Dumas"],
+      "a": 0,
+      "w": "Charles Perrault, a civil servant at the court of Louis XIV who turned folk stories into polished literary tales.",
+      "more": "He was in his late sixties when he published the collection, and put his young son's name on it, possibly to avoid ridicule. Each tale ended with a moral in verse. The term 'fairy tale', or conte de fées, was coined by another French writer, Madame d'Aulnoy, in the 1690s."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these children's classics in order of when they appeared, earliest first.",
+      "o": ["Alice's Adventures in Wonderland", "Pinocchio", "Peter Pan, on the stage", "Winnie-the-Pooh"],
+      "w": "Alice in 1865, Pinocchio as a book in 1883, Peter Pan on the stage in 1904 and Winnie-the-Pooh in 1926.",
+      "more": "Carlo Collodi's Pinocchio began as a magazine serial in 1881, and the original ending had the puppet hanged, which readers protested. J. M. Barrie's play Peter Pan opened in London in December 1904 and was later turned into a novel. A. A. Milne based the character of Pooh on his son's teddy bear, named after a real bear at London Zoo."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these tales were collected by the Brothers Grimm? Select all that apply.",
+      "o": ["Hansel and Gretel", "Rumpelstiltskin", "Rapunzel", "Beauty and the Beast", "Aladdin", "The Little Mermaid"],
+      "a": [0, 1, 2],
+      "w": "Hansel and Gretel, Rumpelstiltskin and Rapunzel are Grimm tales. Beauty and the Beast is French, Aladdin comes from the Arabian Nights, and The Little Mermaid is by Hans Christian Andersen.",
+      "more": "Beauty and the Beast was first written down by Gabrielle-Suzanne de Villeneuve in 1740 and shortened by Jeanne-Marie Leprince de Beaumont in 1756. Aladdin was added to the Arabian Nights by the French translator Antoine Galland, from a story told to him by a Syrian storyteller. Rapunzel was borrowed by the Grimms from an earlier German version."
+    }
+  ]
+}
