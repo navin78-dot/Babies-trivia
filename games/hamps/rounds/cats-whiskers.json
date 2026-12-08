@@ -47,7 +47,7 @@
     },
     {
       "d": "easy",
-      "q": "Which cartoon cat has spent more than eighty years being outwitted by a mouse called Jerry?",
+      "q": "Which cartoon cat has spent more than eighty years being outwitted by a small rodent called Jerry?",
       "o": ["Tom", "Top Cat", "Sylvester", "Salem"],
       "a": 0,
       "w": "Tom, the grey-and-white cat from Tom and Jerry, which was created in 1940 by William Hanna and Joseph Barbera.",
