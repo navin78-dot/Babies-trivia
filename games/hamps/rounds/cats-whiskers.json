@@ -1,0 +1,106 @@
+{
+  "id": "cats-whiskers",
+  "name": "The Cat's Whiskers",
+  "subject": "Cats",
+  "tagline": "Eleven questions on the animal that ignores you on purpose, from a lasagne-loving cartoon to a famous box with a very uncertain occupant. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🐈",
+  "theme": {
+    "font": "Chewy",
+    "accent": "#EA580C",
+    "accent2": "#374151",
+    "accentDark": "#FDBA74",
+    "accent2Dark": "#D1D5DB"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "What is the name of the low, rumbling sound that a contented cat makes by vibrating its throat?",
+      "o": ["Purring", "Trilling", "Chirping", "Hissing"],
+      "a": 0,
+      "w": "Purring, which cats make while breathing in and out, at a frequency of around 25 to 150 vibrations a second.",
+      "more": "Cats purr when they are happy, but also when they are frightened, injured or giving birth, so it seems to be a way of soothing themselves as well. A common claim is that the frequency helps heal bones, though the evidence for it is thin. Big cats such as lions and tigers can roar but cannot purr in the same way, while smaller cats can purr but not roar."
+    },
+    {
+      "d": "easy",
+      "q": "Which slender, talkative breed of cat, with blue almond-shaped eyes and dark 'points' on its ears, face, paws and tail, is named after a former kingdom?",
+      "o": ["The Siamese", "The Persian", "The Maine Coon", "The Ragdoll"],
+      "a": 0,
+      "w": "The Siamese, whose dark points come from a temperature-sensitive pigment that is active only in the cooler parts of the body.",
+      "more": "Siamese kittens are born almost white, and darken as they age, with the colour appearing first on the coolest parts, the extremities. The breed is famous for its loud, human-like voice and for demanding attention. Two Siamese cats were the villains of Disney's Lady and the Tramp in 1955, in a song many viewers now find offensive."
+    },
+    {
+      "d": "easy",
+      "q": "According to the old proverb, how many lives does a cat have?",
+      "o": ["Nine", "Seven", "Three", "Twelve"],
+      "a": 0,
+      "w": "Nine. The saying is that a cat has nine lives because it survives falls and scrapes that would kill other animals.",
+      "more": "In Spanish-speaking countries and parts of the Arab world, the traditional number is seven, and in Turkey it is six. Cats have a 'righting reflex' that lets them twist in mid-air and land on their feet. Vets have noted that cats can still be badly injured by falls, and sometimes fare worse from short ones than from long ones."
+    },
+    {
+      "d": "easy",
+      "q": "Which orange cartoon cat, created by Jim Davis in 1978, loves lasagne, hates Mondays and torments a dog called Odie?",
+      "o": ["Garfield", "Heathcliff", "Felix", "Sylvester"],
+      "a": 0,
+      "w": "Garfield, whose strip is listed by Guinness World Records as the most widely syndicated comic strip in the world.",
+      "more": "He lives with the hapless Jon Arbuckle, and the strip has run for nearly half a century. Davis named the cat after his grandfather, James Garfield Davis. A fan-made version of the strip, with Garfield's thoughts removed, showed that it works as a comic about a lonely man, and became a cult hit."
+    },
+    {
+      "d": "easy",
+      "q": "Which cartoon cat has spent more than eighty years being outwitted by a mouse called Jerry?",
+      "o": ["Tom", "Top Cat", "Sylvester", "Salem"],
+      "a": 0,
+      "w": "Tom, the grey-and-white cat from Tom and Jerry, which was created in 1940 by William Hanna and Joseph Barbera.",
+      "more": "He was originally called Jasper in the first short, 'Puss Gets the Boot'. The duo made more than a hundred shorts at MGM, and the series won seven Academy Awards for animated short film. There is almost no dialogue, so the cartoons work in any language."
+    },
+    {
+      "d": "medium",
+      "q": "Which goddess of the home, protection and fertility, worshipped in the Nile Delta, is shown with the head of a cat?",
+      "o": ["Bastet", "Isis", "Hathor", "Sekhmet"],
+      "a": 0,
+      "w": "Bastet, whose main temple stood in the city of Bubastis in the Nile Delta.",
+      "more": "Cats were so revered that killing one, even by accident, could be punished harshly, and many were mummified and buried in huge cemeteries. According to a later Greek writer, the Persians used cats to their advantage at the Battle of Pelusium in 525 BCE, driving them in front of the Egyptian army. Archaeologists have found hundreds of thousands of cat mummies, some of which were sent to England as fertiliser in the 1800s."
+    },
+    {
+      "d": "medium",
+      "q": "Which large, long-haired American cat, with tufted ears and a bushy tail, is the official state cat of its home state?",
+      "o": ["The Maine Coon", "The Norwegian Forest Cat", "The Ragdoll", "The Bengal"],
+      "a": 0,
+      "w": "The Maine Coon, one of the largest domestic breeds, with males that can weigh around 8 to 11 kilograms.",
+      "more": "The name is thought to come from the animal's tail, which looks like a raccoon's, and a legend that it was the result of a cross with one, which is biologically impossible. It is a natural breed that developed in New England's cold winters, and has big paws that work like snowshoes. The breed was among the first to be exhibited at cat shows in the United States."
+    },
+    {
+      "d": "medium",
+      "q": "What is the main job of a cat's whiskers?",
+      "o": ["Sensing nearby objects and movements in the air, especially in the dark", "Keeping the cat balanced when it falls", "Cooling the cat down in hot weather", "Attracting a mate"],
+      "a": 0,
+      "w": "Sensing. Whiskers, which scientists call vibrissae, are rooted deep in the skin and packed with nerves.",
+      "more": "They help a cat judge gaps, detect prey and feel changes in air currents, which is useful for hunting at night. Cats also have shorter whiskers on the backs of their front legs. A common belief is that a cat's whiskers are as wide as its body, so it can measure whether it will fit through a space, though this is only roughly true."
+    },
+    {
+      "d": "hard",
+      "q": "Which physicist's 1935 thought experiment imagined a cat sealed in a box with a radioactive atom, a Geiger counter and a vial of poison?",
+      "o": ["Erwin Schrödinger", "Werner Heisenberg", "Niels Bohr", "Max Planck"],
+      "a": 0,
+      "w": "Erwin Schrödinger, an Austrian physicist, who devised it to show how absurd quantum rules seem when applied to everyday objects.",
+      "more": "According to the standard reading of quantum mechanics, the atom is in a mix of decayed and not decayed states until it is observed, so the cat would be both alive and dead. Schrödinger did not intend that as a serious picture of how the world works, and his aim was to challenge it. Physicists still debate how to interpret the experiment, and the 'Schrödinger's cat' has become a common cultural reference."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these famous cats in order of when they first appeared, earliest first.",
+      "o": ["Felix the Cat", "Hello Kitty", "Nyan Cat", "Grumpy Cat goes viral"],
+      "w": "Felix in 1919, Hello Kitty in 1974, Nyan Cat in 2011 and Grumpy Cat's viral fame in 2012.",
+      "more": "Felix was so popular in the silent era that RCA used a Felix model as the test image for early television broadcasts in the 1920s. Hello Kitty, created by the Japanese company Sanrio, has no visible mouth. Grumpy Cat, whose real name was Tardar Sauce, became a global star after a photo was posted on Reddit in 2012 and died in 2019."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these cats belong to the genus Panthera, the 'big cats' that can roar? Select all that apply.",
+      "o": ["Lion", "Jaguar", "Snow leopard", "Cougar", "Cheetah", "Clouded leopard"],
+      "a": [0, 1, 2],
+      "w": "Lion, jaguar and snow leopard are Panthera. The cougar, cheetah and clouded leopard belong to other genera.",
+      "more": "The roar of Panthera cats depends on a flexible hyoid bone and special vocal cords, though the snow leopard, oddly, cannot roar and 'chuffs' instead. Cougars, also called pumas, can purr and scream but not roar. The clouded leopard is a separate lineage that split off early and has the longest canine teeth in proportion to its skull of any living cat."
+    }
+  ]
+}
