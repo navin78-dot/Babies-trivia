@@ -1,7 +1,7 @@
 {
   "game": "babies",
   "roundsDir": "rounds",
-  "today": "2026-12-08",
+  "today": "2026-12-09",
   "season": 12,
   "queueCount": 0,
   "target": 5,
@@ -338,7 +338,7 @@
     "hamps": {
       "game": "hamps",
       "roundsDir": "games/hamps/rounds",
-      "today": "2026-12-08",
+      "today": "2026-12-09",
       "season": 11,
       "queueCount": 5,
       "target": 5,
