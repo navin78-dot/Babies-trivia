@@ -1,0 +1,106 @@
+{
+  "id": "yo-ho-ho",
+  "name": "Yo Ho Ho",
+  "subject": "Pirates",
+  "tagline": "Eleven questions on buccaneers, privateers and the thieves of the high seas, from a beard on fire to a movie about a lifeboat. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🏴‍☠️",
+  "theme": {
+    "font": "Pirata One",
+    "accent": "#1E3A8A",
+    "accent2": "#B91C1C",
+    "accentDark": "#93C5FD",
+    "accent2Dark": "#FCA5A5"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which pirate, who tied slow-burning fuses into his beard to terrify his enemies, was killed in a battle off the coast of North Carolina in 1718?",
+      "o": ["Blackbeard", "Captain Kidd", "Calico Jack", "Henry Morgan"],
+      "a": 0,
+      "w": "Blackbeard, whose real name was probably Edward Teach, and whose flagship was the Queen Anne's Revenge.",
+      "more": "He was shot and stabbed many times in a fight with a Royal Navy force sent by the governor of Virginia, and his head was hung from the bowsprit of the victor's ship. Most of what we know about his reputation came from a newspaper and a 1724 book, A General History of the Pyrates. He only ever fought a few battles, preferring to frighten ships into surrender."
+    },
+    {
+      "d": "easy",
+      "q": "Which 1883 adventure novel by Robert Louis Stevenson introduced the one-legged pirate Long John Silver?",
+      "o": ["Treasure Island", "Kidnapped", "Robinson Crusoe", "Swallows and Amazons"],
+      "a": 0,
+      "w": "Treasure Island, narrated by Jim Hawkins, a boy who finds a map in a dead pirate's sea chest.",
+      "more": "Stevenson began it by drawing a map of an imaginary island to amuse his stepson, and wrote the story one chapter a day, reading each aloud to his family. Much of what we think of as pirate lore, such as the black spot, the wooden leg and the parrot, comes from this book. The parrot, called Captain Flint, squawks 'Pieces of eight!'"
+    },
+    {
+      "d": "easy",
+      "q": "Which eyeliner-wearing, wobbly-walking pirate captain leads a film series based on a Disney theme-park ride?",
+      "o": ["Captain Jack Sparrow", "Captain Hook", "Captain Barbossa", "Long John Silver"],
+      "a": 0,
+      "w": "Captain Jack Sparrow, in Pirates of the Caribbean: The Curse of the Black Pearl, released in 2003.",
+      "more": "The ride opened at Disneyland in 1967 and was the last attraction that Walt Disney personally oversaw. Depp's performance, said to be inspired partly by the Rolling Stones guitarist Keith Richards, earned him an Oscar nomination. The first film's success was a surprise, because the studio had worried that pirate films were no longer popular."
+    },
+    {
+      "d": "easy",
+      "q": "Which brightly coloured bird is the traditional companion of the cartoon pirate, perched on his shoulder?",
+      "o": ["A parrot", "A macaw's cousin, the cockatiel", "A seagull", "A toucan"],
+      "a": 0,
+      "w": "A parrot, which became a pirate trademark largely thanks to Treasure Island.",
+      "more": "Real sailors did bring home parrots from tropical ports, as they were valuable curiosities, and a bird that could talk was a prized souvenir. Some parrots live for decades, so a pirate could in theory keep one for a lifetime. Treasure Island's Captain Flint is said to be more than a century old."
+    },
+    {
+      "d": "easy",
+      "q": "What were the 'pieces of eight' that pirates in the Caribbean plundered, made of?",
+      "o": ["Silver", "Gold", "Copper", "Bronze"],
+      "a": 0,
+      "w": "Silver. They were Spanish dollars, each worth eight reales, which could be cut into eight pieces to make change.",
+      "more": "The coins were minted from silver mined in Mexico and Potosí, in modern Bolivia, and carried to Spain in treasure fleets, which made them targets. Spanish dollars were used so widely that they were legal tender in the United States until 1857. They are the reason the dollar sign has a vertical stroke, according to one popular theory."
+    },
+    {
+      "d": "medium",
+      "q": "Which Welsh privateer, who sacked Panama in 1671 and later became lieutenant governor of Jamaica, gave his name to a brand of spiced rum?",
+      "o": ["Henry Morgan", "Francis Drake", "Walter Raleigh", "William Kidd"],
+      "a": 0,
+      "w": "Henry Morgan, who had been commissioned by the English government to attack Spanish ports, so was legally a privateer rather than a pirate.",
+      "more": "He raided Spanish ports and ships around the Caribbean, and his sack of Panama City was among the biggest raids in history. He was arrested for attacking after peace was signed, but was knighted and sent to run Jamaica. He died in 1688 and was buried in Port Royal, which was destroyed by an earthquake in 1692."
+    },
+    {
+      "d": "medium",
+      "q": "Anne Bonny and Mary Read, two of the best-known women pirates, sailed in the 1720s with which captain, nicknamed for his colourful cotton clothes?",
+      "o": ["Calico Jack Rackham", "Black Bart Roberts", "Stede Bonnet", "Charles Vane"],
+      "a": 0,
+      "w": "Calico Jack Rackham, whose crew was captured in 1720 off Jamaica.",
+      "more": "Both women stood trial with the crew and avoided hanging by pleading that they were pregnant. Rackham was hanged at Port Royal, and Anne Bonny is said to have told him that if he had fought like a man he need not have died like a dog. Read died in prison, and Bonny's fate is unknown. Rackham is also credited with the skull-and-crossed-swords flag."
+    },
+    {
+      "d": "medium",
+      "q": "Which widow commanded a fleet of around 1,500 ships and tens of thousands of pirates along the southern coast of the Qing empire in the early 1800s, and then retired with her fortune?",
+      "o": ["Ching Shih", "Empress Cixi", "Grace O'Malley", "Queen Ranavalona"],
+      "a": 0,
+      "w": "Ching Shih, who took over her husband's Red Flag Fleet when he died in 1807 and ran it with a strict code of discipline.",
+      "more": "She defeated the imperial Chinese navy and the Portuguese, and in 1810 negotiated an amnesty with the government that let her keep her loot. She lived to about sixty and ran a gambling house in Canton. Many historians consider her the most successful pirate in history."
+    },
+    {
+      "d": "hard",
+      "q": "In April 2009 snipers from which elite US military unit shot three Somali pirates holding the American Captain Richard Phillips in a lifeboat?",
+      "o": ["The Navy SEALs", "Delta Force", "The Green Berets", "The Marine Raiders"],
+      "a": 0,
+      "w": "The Navy SEALs, who fired from the stern of the USS Bainbridge at night, killing all three at once.",
+      "more": "The pirates had attacked the container ship Maersk Alabama off the coast of Somalia, and Phillips had offered himself as a hostage so that his crew could go free. A fourth pirate, Abduwali Muse, who was negotiating on the Bainbridge, was captured and sentenced to 33 years. The story became the 2013 film Captain Phillips."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these pirate milestones in order, earliest first.",
+      "o": ["Captain William Kidd is hanged in London", "The Pirates of Penzance premieres", "The Pirates of the Caribbean ride opens at Disneyland", "The Pirate Bay file-sharing site launches"],
+      "w": "Kidd was hanged in 1701, The Pirates of Penzance opened in 1879, the Disneyland ride in 1967 and The Pirate Bay in 2003.",
+      "more": "Kidd's body was displayed in an iron cage over the Thames as a warning. Gilbert and Sullivan's comic opera, which has the 'very model of a modern major-general' in it, opened in New York on New Year's Eve 1879 to secure the American copyright. The Pirate Bay was set up in Sweden and became the best-known site for sharing files in the 2000s."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these were real pirates? Select all that apply.",
+      "o": ["Bartholomew Roberts", "Grace O'Malley", "Stede Bonnet", "Captain Hook", "Davy Jones", "Captain Barbossa"],
+      "a": [0, 1, 2],
+      "w": "Bartholomew Roberts, Grace O'Malley and Stede Bonnet were real. Captain Hook, Davy Jones and Captain Barbossa are fictional.",
+      "more": "Roberts, known as Black Bart, captured over 400 ships in three years and was killed in 1722. O'Malley, an Irish clan chief and sea captain, met Elizabeth I in 1593. Bonnet, called the 'Gentleman Pirate', was a wealthy landowner from Barbados who bought his own ship and joined Blackbeard before he was hanged in 1718."
+    }
+  ]
+}
