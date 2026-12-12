@@ -1,0 +1,106 @@
+{
+  "id": "the-great-outdoors",
+  "name": "The Great Outdoors",
+  "subject": "National parks",
+  "tagline": "Eleven questions on America's best idea, from geysers and bison to a bear who wants you to put out your campfire. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🏞️",
+  "theme": {
+    "font": "Bevan",
+    "accent": "#166534",
+    "accent2": "#78350F",
+    "accentDark": "#86EFAC",
+    "accent2Dark": "#FCD34D"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which park, set aside in 1872 and famous for its geysers and hot springs, was the first national park in the world?",
+      "o": ["Yellowstone", "Yosemite", "Grand Teton", "Glacier"],
+      "a": 0,
+      "w": "Yellowstone, which President Ulysses S. Grant signed into law on 1 March 1872.",
+      "more": "It holds roughly half of the world's geysers and other geothermal features, because it sits on top of a huge volcanic hot spot. Wolves, which had been wiped out in the park by the 1920s, were reintroduced in 1995 and changed the way the animals and plants interact. The idea of setting aside land for the public, rather than for private owners, spread around the world from here."
+    },
+    {
+      "d": "easy",
+      "q": "Which famous geyser, named for its reliability, erupts roughly every hour and a half and shoots hot water high into the air?",
+      "o": ["Old Faithful", "Steamboat", "Grand Geyser", "Castle Geyser"],
+      "a": 0,
+      "w": "Old Faithful, which was named in 1870 by members of an exploring expedition, who were impressed by its regular eruptions.",
+      "more": "Each eruption lasts a few minutes and sends up between 14,000 and 32,000 litres of boiling water to a height of about 30 to 55 metres. Rangers can predict the next one to within a few minutes, and post the times in the visitor centre. It is not actually the biggest or the most regular geyser in the park, but its predictability makes it the most popular."
+    },
+    {
+      "d": "easy",
+      "q": "Which huge, shaggy animal, once numbering tens of millions on the Great Plains, was named the national mammal in 2016?",
+      "o": ["The American bison", "The grizzly bear", "The moose", "The elk"],
+      "a": 0,
+      "w": "The American bison, often called the buffalo, though it is not closely related to the true buffalo of Asia and Africa.",
+      "more": "Hunters nearly wiped them out in the 1800s, partly to starve the Plains peoples who depended on them, and by 1900 only a few hundred remained. Conservation efforts, including herds in Yellowstone, brought them back to hundreds of thousands. A bison can run at around 55 kilometres an hour and jump over a fence nearly two metres high."
+    },
+    {
+      "d": "easy",
+      "q": "Which bear in a ranger hat, created in 1944 for the US Forest Service, urges the public that 'Only you can prevent wildfires'?",
+      "o": ["Smokey Bear", "Yogi Bear", "Baloo", "Paddington"],
+      "a": 0,
+      "w": "Smokey Bear, whose campaign is the longest-running public service advertising campaign in American history.",
+      "more": "A real bear cub rescued from a fire in New Mexico in 1950 became the living Smokey, and spent the rest of his life at the National Zoo in Washington. His slogan was changed in 2001 from 'Only you can prevent forest fires' to 'wildfires', since many fires happen on grasslands and other open land. The bear is protected by a federal law, and his name and image can be used only with permission."
+    },
+    {
+      "d": "easy",
+      "q": "Which federal agency, created in 1916, looks after America's national parks, with uniformed rangers in flat-brimmed hats?",
+      "o": ["The National Park Service", "The Forest Service", "The Bureau of Land Management", "The Fish and Wildlife Service"],
+      "a": 0,
+      "w": "The National Park Service, created by President Woodrow Wilson and led by its first director, the businessman Stephen Mather.",
+      "more": "It now looks after more than 400 sites, including national parks, monuments, battlefields, historic sites and seashores, covering some 85 million acres. The Service's founding law tells it to leave the sites 'unimpaired for the enjoyment of future generations'. The flat hat is known as a campaign hat, and it echoes the one worn by army troops who patrolled the first parks."
+    },
+    {
+      "d": "medium",
+      "q": "Which Atlantic-coast national park, the first one east of the Mississippi River, has Cadillac Mountain, one of the first places in the country to see the sunrise for part of the year?",
+      "o": ["Acadia", "Shenandoah", "Cuyahoga Valley", "Biscayne"],
+      "a": 0,
+      "w": "Acadia, which was made a national monument in 1916 and became a national park in 1919.",
+      "more": "Cadillac Mountain is the highest point on the Atlantic seaboard of the United States, and visitors drive up before dawn to watch the sunrise from October to early March. Much of the land was donated by wealthy families, notably John D. Rockefeller Jr., who also paid for its carriage roads. The park gets its name from Acadia, the old French name for the region."
+    },
+    {
+      "d": "medium",
+      "q": "Which national park near Moab holds more than 2,000 natural sandstone spans, including Delicate Arch, which appears on the state's licence plates?",
+      "o": ["Arches", "Zion", "Bryce Canyon", "Canyonlands"],
+      "a": 0,
+      "w": "Arches, a high desert park where wind, water and ice have carved the red rock over millions of years.",
+      "more": "Delicate Arch, about 20 metres high, is a freestanding arch that is reached by a three-mile hike. The writer Edward Abbey worked there as a seasonal ranger in the 1950s and described it in his book Desert Solitaire. The arches will eventually collapse, and one called Wall Arch fell in 2008."
+    },
+    {
+      "d": "medium",
+      "q": "Which subtropical national park, called a 'river of grass', is the only place in the world where alligators and crocodiles live side by side?",
+      "o": ["The Everglades", "Biscayne", "Dry Tortugas", "Big Cypress"],
+      "a": 0,
+      "w": "The Everglades, a vast, slow-moving sheet of fresh water that flows south across a shallow plain to the sea.",
+      "more": "The park was created in 1947, the same year that Marjory Stoneman Douglas published her book The Everglades: River of Grass, which helped change how Americans saw swamps. It is also home to manatees, the endangered Florida panther and huge pythons, which were released by pet owners and have devastated small mammals. Drainage for farms and cities has taken away much of the original wetland."
+    },
+    {
+      "d": "hard",
+      "q": "Which park on the border of Tennessee and North Carolina is the most visited in the nation, with well over 12 million visits a year, and charges no entrance fee?",
+      "o": ["Great Smoky Mountains", "Grand Canyon", "Zion", "Rocky Mountain"],
+      "a": 0,
+      "w": "Great Smoky Mountains, which is within a day's drive of about half the American population.",
+      "more": "Entry is free because of a condition in the deals that created the park, in which Tennessee gave land on the understanding that people could use the road across it without paying. The park is known for its blue haze, which comes from natural chemicals released by the trees, and for its huge variety of salamanders. It attracts more visitors than most of the other major parks combined."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these milestones in American conservation in order, earliest first.",
+      "o": ["Lincoln signs the Yosemite Grant", "The Sierra Club is founded", "Glacier National Park is established", "The Wilderness Act is signed"],
+      "w": "The Yosemite Grant in 1864, the Sierra Club in 1892, Glacier National Park in 1910 and the Wilderness Act in 1964.",
+      "more": "The Yosemite Grant, signed in the middle of the Civil War, gave the valley to California to protect it, and was a forerunner of the national parks. The Sierra Club was founded in San Francisco by the naturalist John Muir and others. The Wilderness Act created the National Wilderness Preservation System, which protects wild land from roads and development."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these are official US national parks? Select all that apply.",
+      "o": ["Death Valley", "Congaree", "Big Bend", "Mount Rushmore", "Devils Tower", "The Statue of Liberty"],
+      "a": [0, 1, 2],
+      "w": "Death Valley, Congaree and Big Bend are national parks. Mount Rushmore is a national memorial, and Devils Tower and the Statue of Liberty are national monuments.",
+      "more": "Devils Tower, in Wyoming, was the first national monument, declared by Theodore Roosevelt in 1906. Congaree, in South Carolina, protects one of the largest old-growth floodplain forests in the south-east and became a national park in 2003. Death Valley holds the record for the highest air temperature ever reliably recorded on Earth, 134 degrees Fahrenheit in 1913."
+    }
+  ]
+}
