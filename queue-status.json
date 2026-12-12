@@ -1,27 +1,27 @@
 {
   "game": "babies",
   "roundsDir": "rounds",
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "season": 12,
   "queueCount": 0,
   "target": 5,
   "fill": 5,
   "queue": [],
   "poll": {
-    "key": "2026-12-10",
-    "closes": "2026-12-12",
-    "decides": "2026-12-13",
+    "key": "2026-12-12",
+    "closes": "2026-12-13",
+    "decides": "2026-12-15",
     "options": []
   },
   "upcoming": [
     {
-      "day": "2026-12-12",
+      "day": "2026-12-13",
       "id": null,
       "name": null,
       "how": "nothing"
     },
     {
-      "day": "2026-12-13",
+      "day": "2026-12-15",
       "id": null,
       "name": null,
       "how": "nothing"
@@ -338,11 +338,11 @@
     "hamps": {
       "game": "hamps",
       "roundsDir": "games/hamps/rounds",
-      "today": "2026-12-11",
+      "today": "2026-12-12",
       "season": 11,
-      "queueCount": 5,
+      "queueCount": 4,
       "target": 5,
-      "fill": 0,
+      "fill": 1,
       "queue": [
         {
           "id": "high-seas",
@@ -369,14 +369,6 @@
           "requestId": null
         },
         {
-          "id": "cats-whiskers",
-          "name": "The Cat's Whiskers",
-          "subject": "Cats",
-          "onPollSince": "2026-12-08",
-          "retired": false,
-          "requestId": null
-        },
-        {
           "id": "yo-ho-ho",
           "name": "Yo Ho Ho",
           "subject": "Pirates",
@@ -386,27 +378,23 @@
         }
       ],
       "poll": {
-        "key": "2026-12-10",
-        "closes": "2026-12-12",
-        "decides": "2026-12-13",
-        "options": [
-          {
-            "id": "yo-ho-ho"
-          }
-        ]
+        "key": "2026-12-12",
+        "closes": "2026-12-13",
+        "decides": "2026-12-15",
+        "options": []
       },
       "upcoming": [
-        {
-          "day": "2026-12-12",
-          "id": "cats-whiskers",
-          "name": "The Cat's Whiskers",
-          "how": "poll"
-        },
         {
           "day": "2026-12-13",
           "id": "yo-ho-ho",
           "name": "Yo Ho Ho",
-          "how": "leading"
+          "how": "poll"
+        },
+        {
+          "day": "2026-12-15",
+          "id": "high-seas",
+          "name": "High Seas",
+          "how": "queue"
         }
       ],
       "dropped": [
@@ -691,6 +679,12 @@
           "id": "once-upon-a-time",
           "name": "Once Upon a Time",
           "how": "poll"
+        },
+        {
+          "day": "2026-12-12",
+          "id": "cats-whiskers",
+          "name": "The Cat's Whiskers",
+          "how": "poll"
         }
       ],
       "requestsWaiting": [],
@@ -753,8 +747,8 @@
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 0
+      "need": 1
     }
   },
-  "totalNeed": 5
+  "totalNeed": 6
 }
