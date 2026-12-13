@@ -63,7 +63,7 @@
     },
     {
       "d": "medium",
-      "q": "Which hard-boiled California private eye, created by Raymond Chandler, narrates The Big Sleep and Farewell, My Lovely in a wry first-person voice?",
+      "q": "Which hard-boiled private eye, created by Raymond Chandler, narrates The Big Sleep and Farewell, My Lovely in a wry first-person voice?",
       "o": ["Philip Marlowe", "Sam Spade", "Mike Hammer", "Lew Archer"],
       "a": 0,
       "w": "Philip Marlowe, who walks the 'mean streets' of 1930s and 1940s Los Angeles.",
