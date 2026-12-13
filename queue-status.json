@@ -340,9 +340,9 @@
       "roundsDir": "games/hamps/rounds",
       "today": "2026-12-12",
       "season": 11,
-      "queueCount": 4,
+      "queueCount": 5,
       "target": 5,
-      "fill": 1,
+      "fill": 0,
       "queue": [
         {
           "id": "high-seas",
@@ -375,13 +375,25 @@
           "onPollSince": "2026-12-10",
           "retired": false,
           "requestId": null
+        },
+        {
+          "id": "the-great-outdoors",
+          "name": "The Great Outdoors",
+          "subject": "National parks",
+          "onPollSince": "2026-12-12",
+          "retired": false,
+          "requestId": null
         }
       ],
       "poll": {
         "key": "2026-12-12",
         "closes": "2026-12-13",
         "decides": "2026-12-15",
-        "options": []
+        "options": [
+          {
+            "id": "the-great-outdoors"
+          }
+        ]
       },
       "upcoming": [
         {
@@ -392,9 +404,9 @@
         },
         {
           "day": "2026-12-15",
-          "id": "high-seas",
-          "name": "High Seas",
-          "how": "queue"
+          "id": "the-great-outdoors",
+          "name": "The Great Outdoors",
+          "how": "leading"
         }
       ],
       "dropped": [
@@ -741,14 +753,15 @@
         "Solar Flair (The planets)",
         "Table for Twenty (Hamptons restaurants)",
         "The Big Cheese (Cheese)",
+        "The Great Outdoors (National parks)",
         "Trick or Treat (Halloween)",
         "Turning Points (World history)",
         "Twang (Country music)",
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 1
+      "need": 0
     }
   },
-  "totalNeed": 6
+  "totalNeed": 5
 }
