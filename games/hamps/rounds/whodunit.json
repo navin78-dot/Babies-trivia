@@ -1,0 +1,106 @@
+{
+  "id": "whodunit",
+  "name": "Whodunit",
+  "subject": "Detectives and crime fiction",
+  "tagline": "Eleven questions on sleuths, suspects and the butler who probably didn't do it, from a moustache and little grey cells to a play that has been running since 1952. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🔍",
+  "theme": {
+    "font": "Cutive Mono",
+    "accent": "#1F2937",
+    "accent2": "#9F1239",
+    "accentDark": "#D1D5DB",
+    "accent2Dark": "#FDA4AF"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which Belgian detective, with a magnificent moustache and a fondness for his 'little grey cells', was created by Agatha Christie?",
+      "o": ["Hercule Poirot", "Inspector Maigret", "Lord Peter Wimsey", "Father Brown"],
+      "a": 0,
+      "w": "Hercule Poirot, who first appeared in The Mysterious Affair at Styles in 1920 and went on to star in 33 novels and dozens of short stories.",
+      "more": "Christie later said she grew tired of him, and in 1975, in Curtain, she finally killed him off. The New York Times marked his death with a front-page obituary, the only time it has done so for a fictional character. Actors who have played him include Peter Ustinov, David Suchet and Kenneth Branagh."
+    },
+    {
+      "d": "easy",
+      "q": "Which spinster from the village of St Mary Mead solves murders by comparing suspects to people she has known?",
+      "o": ["Miss Marple", "Jessica Fletcher", "Nancy Drew", "Miss Fisher"],
+      "a": 0,
+      "w": "Miss Marple, another creation of Agatha Christie, whose first appearance was in a short story in 1927.",
+      "more": "Her first full-length novel was The Murder at the Vicarage in 1930. She solves cases by noticing how human behaviour repeats itself, and says that she has never been surprised by what people do. Margaret Rutherford, Joan Hickson and Geraldine McEwan are among the actresses who have played her."
+    },
+    {
+      "d": "easy",
+      "q": "Which rumpled TV detective, in a shabby raincoat and with a cigar, is famous for turning at the door and saying 'Just one more thing'?",
+      "o": ["Columbo", "Kojak", "Magnum", "Quincy"],
+      "a": 0,
+      "w": "Columbo, played by Peter Falk, a Los Angeles homicide detective who seemed forgetful but was brilliant.",
+      "more": "Each episode shows the murder first, so that viewers know who did it, and the fun is in watching Columbo catch the killer. His wife, who is often mentioned, is never seen. The series first aired in 1968 and ran on and off for more than thirty years, and Falk reportedly chose the raincoat from his own wardrobe."
+    },
+    {
+      "d": "easy",
+      "q": "Which teenage sleuth, with titian hair and a blue roadster, has been solving mysteries in River Heights since 1930?",
+      "o": ["Nancy Drew", "Harriet the Spy", "Veronica Mars", "Trixie Belden"],
+      "a": 0,
+      "w": "Nancy Drew, whose adventures were credited to 'Carolyn Keene', a name used by a series of ghostwriters.",
+      "more": "The series was devised by the publisher Edward Stratemeyer, whose syndicate also produced the Hardy Boys. The first books were mostly written by Mildred Wirt Benson, a journalist who was paid a flat fee and had no credit. Many American women, including several Supreme Court justices, have named Nancy Drew as an early inspiration."
+    },
+    {
+      "d": "easy",
+      "q": "In mystery writing, what is the name for a false clue that leads the reader and the detective towards the wrong suspect?",
+      "o": ["A red herring", "A black sheep", "A white elephant", "A wild goose"],
+      "a": 0,
+      "w": "A red herring, a phrase that has come to mean anything that distracts from the real issue.",
+      "more": "The usual explanation is that a strong-smelling smoked herring could be dragged across a trail to throw hounds off the scent. The phrase became popular after a journalist, William Cobbett, used the story in 1807 as a metaphor for how newspapers misled readers. Many historians now think that the hunting practice itself may be a later invention."
+    },
+    {
+      "d": "medium",
+      "q": "Which 1841 story, in which a murder in a locked Paris room turns out to be the work of an orangutan, is generally called the first detective story?",
+      "o": ["The Murders in the Rue Morgue", "The Purloined Letter", "The Woman in White", "The Moonstone"],
+      "a": 0,
+      "w": "The Murders in the Rue Morgue, whose amateur detective, C. Auguste Dupin, solves the crime through logic.",
+      "more": "The tale set the pattern for the genre: a brilliant eccentric detective, a less clever friend who narrates, and a puzzle that appears impossible. The word 'detective' was hardly in use at the time, and the author called the tale one of 'ratiocination'. Dupin was a model for Sherlock Holmes, though Conan Doyle's hero sneers at him."
+    },
+    {
+      "d": "medium",
+      "q": "Which hard-boiled California private eye, created by Raymond Chandler, narrates The Big Sleep and Farewell, My Lovely in a wry first-person voice?",
+      "o": ["Philip Marlowe", "Sam Spade", "Mike Hammer", "Lew Archer"],
+      "a": 0,
+      "w": "Philip Marlowe, who walks the 'mean streets' of 1930s and 1940s Los Angeles.",
+      "more": "Humphrey Bogart played him in the 1946 film version of The Big Sleep, with a script co-written by William Faulkner. Chandler was a former oil executive who started writing fiction in his forties, after losing his job during the Depression. Sam Spade, his rival in the genre, was created by Dashiell Hammett."
+    },
+    {
+      "d": "medium",
+      "q": "Which 2005 Swedish crime novel by the journalist Stieg Larsson introduced the hacker Lisbeth Salander?",
+      "o": ["The Girl with the Dragon Tattoo", "The Snowman", "The Girl on the Train", "Gone Girl"],
+      "a": 0,
+      "w": "The Girl with the Dragon Tattoo, the first book of the Millennium trilogy, which helped to start a craze for 'Nordic noir'.",
+      "more": "Larsson died of a heart attack in 2004, before any of the books was published, and never knew his success. The trilogy sold more than 100 million copies worldwide. The books were filmed in Swedish and again by David Fincher in 2011, with Rooney Mara as Salander."
+    },
+    {
+      "d": "hard",
+      "q": "Which Agatha Christie play, which opened in London in 1952, holds the record as the longest-running show of any kind in the world?",
+      "o": ["The Mousetrap", "Witness for the Prosecution", "Murder on the Orient Express", "Death on the Nile"],
+      "a": 0,
+      "w": "The Mousetrap, which opened at the Ambassadors Theatre in November 1952 and moved to the St Martin's Theatre in 1974.",
+      "more": "Audiences are asked at the end not to reveal who the murderer is. It had not missed a night until the pandemic shut London theatres in March 2020, and it reopened in 2021. The play was originally a radio piece written for Queen Mary's eightieth birthday, and Christie assumed it would run for only a few months."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these crime-fiction milestones in order, earliest first.",
+      "o": ["A Study in Scarlet introduces a consulting detective", "Agatha Christie vanishes for eleven days", "The Maltese Falcon is published", "CSI premieres on American television"],
+      "w": "A Study in Scarlet in 1887, Christie's disappearance in 1926, The Maltese Falcon in 1930 and CSI in 2000.",
+      "more": "Christie's car was found abandoned in Surrey, and a huge search ended when she was spotted at a Harrogate hotel, registered under the surname of her husband's mistress. Dashiell Hammett's novel, serialised in the pulp magazine Black Mask in 1929 and 1930, made the hard-boiled style respectable. CSI, set in Las Vegas, spawned two spin-offs and made forensic science a popular obsession."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these were written by Agatha Christie? Select all that apply.",
+      "o": ["And Then There Were None", "Death on the Nile", "Murder on the Orient Express", "Rebecca", "The Name of the Rose", "Gone Girl"],
+      "a": [0, 1, 2],
+      "w": "And Then There Were None, Death on the Nile and Murder on the Orient Express are all by Christie. Rebecca is by Daphne du Maurier, The Name of the Rose by Umberto Eco and Gone Girl by Gillian Flynn.",
+      "more": "And Then There Were None, from 1939, is the best-selling mystery of all time, with more than 100 million copies sold. Christie is the best-selling novelist in history after the Bible and Shakespeare, according to Guinness World Records. Rebecca, a gothic romance, was filmed by Alfred Hitchcock in 1940 and won Best Picture."
+    }
+  ]
+}
