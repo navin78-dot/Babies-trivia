@@ -1,0 +1,106 @@
+{
+  "id": "mind-games",
+  "name": "Mind Games",
+  "subject": "Psychology and the mind",
+  "tagline": "Eleven questions on dogs that drool, inkblots, obedient volunteers and the doomsday cult that proved a point, from a couch in Vienna to a prison in a basement. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🧠",
+  "theme": {
+    "font": "Comfortaa",
+    "accent": "#0F766E",
+    "accent2": "#4338CA",
+    "accentDark": "#5EEAD4",
+    "accent2Dark": "#A5B4FC"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which scientist found that dogs would drool at the sound of a bell if it had been rung every time they were fed?",
+      "o": ["Ivan Pavlov", "B. F. Skinner", "Carl Jung", "Sigmund Freud"],
+      "a": 0,
+      "w": "Ivan Pavlov, whose experiments showed what is now called classical conditioning, in which a signal learned to stand for food.",
+      "more": "He had won the Nobel Prize in 1904 for his research on digestion, not for the dogs, and he noticed the drooling by accident, since his dogs began salivating when they saw the lab assistant who fed them. He used various signals, such as buzzers and metronomes, and not only bells. He disliked the Soviet regime but was left alone because of his fame."
+    },
+    {
+      "d": "easy",
+      "q": "Which Viennese doctor, known for his couch and his interpretation of dreams, founded psychoanalysis?",
+      "o": ["Sigmund Freud", "Carl Jung", "Alfred Adler", "Erik Erikson"],
+      "a": 0,
+      "w": "Sigmund Freud, who published The Interpretation of Dreams in 1899, dated 1900.",
+      "more": "He argued that much of what people do is driven by wishes and memories of which they are unaware, and that talking about them can bring relief. Many of his specific theories have not held up, but his idea of an unconscious mind has shaped how people think about themselves. He fled the Nazis in 1938 and died in London a year later. His couch is now in a museum there."
+    },
+    {
+      "d": "easy",
+      "q": "About how many hours of sleep a night do experts recommend for most adults?",
+      "o": ["7 to 9 hours", "4 to 5 hours", "5 to 6 hours", "10 to 12 hours"],
+      "a": 0,
+      "w": "Between seven and nine hours a night, according to most sleep scientists.",
+      "more": "Regularly sleeping less than that is linked to problems with memory, mood and the immune system, and even to a higher risk of heart disease. A small percentage of people carry a gene that lets them do well on about six hours, but almost everyone who thinks they are one of them is mistaken. Teenagers need more, around eight to ten hours, and their body clocks naturally run later."
+    },
+    {
+      "d": "easy",
+      "q": "Which psychological test asks people what they see in a series of ten symmetrical inkblots?",
+      "o": ["The Rorschach test", "The Turing test", "The Myers-Briggs test", "The Stroop test"],
+      "a": 0,
+      "w": "The Rorschach test, devised by the Swiss psychiatrist Hermann Rorschach, who published it in 1921.",
+      "more": "Rorschach died only a year after publishing, at 37, and never saw how widely the test would be used. Psychologists have long criticised its scoring as unreliable, though some still use it. A popular belief that there are right and wrong answers is false, because the examiner is looking at how people describe what they see."
+    },
+    {
+      "d": "easy",
+      "q": "What do the letters 'IQ' stand for?",
+      "o": ["Intelligence quotient", "Intellectual quality", "Inner question", "Instinct quotient"],
+      "a": 0,
+      "w": "Intelligence quotient, a score from a test of reasoning, in which the average is set at 100.",
+      "more": "The first modern intelligence test was written by the French psychologist Alfred Binet in 1905 to identify children who needed extra help at school, not to rank people. The German psychologist William Stern came up with the idea of dividing mental age by actual age. Average scores around the world rose through the twentieth century, which is called the Flynn effect."
+    },
+    {
+      "d": "medium",
+      "q": "In Stanley Milgram's obedience experiments at Yale, begun in 1961, roughly what share of volunteers gave what they thought were the maximum 450-volt shocks to a stranger when told to by an experimenter?",
+      "o": ["About two-thirds", "About one in twenty", "About a quarter", "Almost everybody"],
+      "a": 0,
+      "w": "About two-thirds. In the best-known version, 26 of the 40 volunteers went all the way to the top of the scale.",
+      "more": "The 'learner' was an actor and received no shocks, though the volunteers did not know this. Many of them were visibly distressed but continued when the experimenter told them they must. The results varied widely between versions of the experiment, and later researchers who studied Milgram's records have questioned how convincing the set-up really was."
+    },
+    {
+      "d": "medium",
+      "q": "Which effect, named after two Cornell psychologists, describes how people with little skill at something tend to overestimate their own ability?",
+      "o": ["The Dunning-Kruger effect", "The placebo effect", "The Barnum effect", "The halo effect"],
+      "a": 0,
+      "w": "The Dunning-Kruger effect, from a 1999 paper by David Dunning and Justin Kruger called 'Unskilled and Unaware of It'.",
+      "more": "The pair won an Ig Nobel Prize, a parody award for research that makes people laugh and then think, in 2000. Some statisticians say part of the pattern could be a side effect of the way the data are measured. The idea that the most confident people are the least competent has become a popular cliché, though the research is more subtle."
+    },
+    {
+      "d": "medium",
+      "q": "Which American psychologist described a 'hierarchy of needs', with food and shelter at the base and self-actualisation at the top?",
+      "o": ["Abraham Maslow", "Jean Piaget", "Erik Erikson", "Albert Bandura"],
+      "a": 0,
+      "w": "Abraham Maslow, who first set out the idea in a 1943 paper called 'A Theory of Human Motivation'.",
+      "more": "The pyramid we know did not come from Maslow himself, but was drawn later by management writers. He believed that people reach for higher needs once their basic ones are met, though he acknowledged that the order is not rigid. He was one of the founders of humanistic psychology, which focused on healthy and creative people instead of on illness."
+    },
+    {
+      "d": "hard",
+      "q": "In 1954 a doomsday cult predicted that a great flood would end the world. Which theory about holding two conflicting beliefs did the psychologist Leon Festinger develop after infiltrating the group?",
+      "o": ["Cognitive dissonance", "Confirmation bias", "Learned helplessness", "Groupthink"],
+      "a": 0,
+      "w": "Cognitive dissonance, the mental discomfort of holding contradictory beliefs, which people reduce by changing their beliefs or by explaining away facts.",
+      "more": "When the flood and the spaceship that was meant to rescue the believers failed to arrive, most followers did not give up. Many became more convinced and started to recruit others. Festinger and his colleagues described the episode in the 1956 book When Prophecy Fails, and he published his theory in 1957."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these milestones in psychology in order, earliest first.",
+      "o": ["Binet and Simon publish the first intelligence test", "Harry Harlow shows that infant monkeys prefer cloth 'mothers'", "Philip Zimbardo runs the Stanford prison experiment", "Daniel Kahneman wins the Nobel Prize in economics"],
+      "w": "The Binet-Simon test in 1905, Harlow's cloth-mother monkeys in 1958, the Stanford prison experiment in 1971 and Kahneman's Nobel Prize in 2002.",
+      "more": "Harlow found that baby monkeys clung to a soft cloth surrogate even when a wire one gave them milk, which showed that comfort matters as much as food. The Stanford prison study was stopped after six days, and later investigators have questioned how spontaneous the guards' behaviour really was. Kahneman, a psychologist, shared the economics prize for his work on how people make judgements under uncertainty."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these are traits in the most widely used scientific model of personality? Select all that apply.",
+      "o": ["Openness", "Conscientiousness", "Neuroticism", "Ambition", "Optimism", "Charisma"],
+      "a": [0, 1, 2],
+      "w": "Openness, conscientiousness and neuroticism are three of the Big Five. The others are extraversion and agreeableness.",
+      "more": "The five factors emerged from decades of research in which people's descriptions of themselves were analysed statistically, and they show up across many cultures. The traits are measured on a scale, so everyone is somewhere in between. Of the five, conscientiousness is the best predictor of success at work and in school."
+    }
+  ]
+}
