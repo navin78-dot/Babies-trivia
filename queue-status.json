@@ -1,7 +1,7 @@
 {
   "game": "babies",
   "roundsDir": "rounds",
-  "today": "2026-12-15",
+  "today": "2026-12-16",
   "season": 13,
   "queueCount": 0,
   "target": 5,
@@ -338,11 +338,11 @@
     "hamps": {
       "game": "hamps",
       "roundsDir": "games/hamps/rounds",
-      "today": "2026-12-15",
+      "today": "2026-12-16",
       "season": 12,
-      "queueCount": 4,
+      "queueCount": 5,
       "target": 5,
-      "fill": 1,
+      "fill": 0,
       "queue": [
         {
           "id": "high-seas",
@@ -375,13 +375,25 @@
           "onPollSince": "2026-12-13",
           "retired": false,
           "requestId": null
+        },
+        {
+          "id": "mind-games",
+          "name": "Mind Games",
+          "subject": "Psychology and the mind",
+          "onPollSince": "2026-12-15",
+          "retired": false,
+          "requestId": null
         }
       ],
       "poll": {
         "key": "2026-12-15",
         "closes": "2026-12-17",
         "decides": "2026-12-19",
-        "options": []
+        "options": [
+          {
+            "id": "mind-games"
+          }
+        ]
       },
       "upcoming": [
         {
@@ -392,9 +404,9 @@
         },
         {
           "day": "2026-12-19",
-          "id": "high-seas",
-          "name": "High Seas",
-          "how": "queue"
+          "id": "mind-games",
+          "name": "Mind Games",
+          "how": "leading"
         }
       ],
       "dropped": [
@@ -735,6 +747,7 @@
         "Kitchen Confidential (Food and drink)",
         "Laugh Track (Comedy)",
         "Log On (Technology and the internet)",
+        "Mind Games (Psychology and the mind)",
         "Mixtape (1980s music)",
         "Money Talks (Money, markets and economics)",
         "Once Upon a Time (Fairy tales and children's stories)",
@@ -761,8 +774,8 @@
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 1
+      "need": 0
     }
   },
-  "totalNeed": 6
+  "totalNeed": 5
 }
