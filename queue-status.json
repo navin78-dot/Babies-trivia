@@ -1,27 +1,27 @@
 {
   "game": "babies",
   "roundsDir": "rounds",
-  "today": "2026-12-16",
+  "today": "2026-12-17",
   "season": 13,
   "queueCount": 0,
   "target": 5,
   "fill": 5,
   "queue": [],
   "poll": {
-    "key": "2026-12-15",
-    "closes": "2026-12-17",
-    "decides": "2026-12-19",
+    "key": "2026-12-17",
+    "closes": "2026-12-19",
+    "decides": "2026-12-20",
     "options": []
   },
   "upcoming": [
     {
-      "day": "2026-12-17",
+      "day": "2026-12-19",
       "id": null,
       "name": null,
       "how": "nothing"
     },
     {
-      "day": "2026-12-19",
+      "day": "2026-12-20",
       "id": null,
       "name": null,
       "how": "nothing"
@@ -338,11 +338,11 @@
     "hamps": {
       "game": "hamps",
       "roundsDir": "games/hamps/rounds",
-      "today": "2026-12-16",
+      "today": "2026-12-17",
       "season": 12,
-      "queueCount": 5,
+      "queueCount": 4,
       "target": 5,
-      "fill": 0,
+      "fill": 1,
       "queue": [
         {
           "id": "high-seas",
@@ -369,14 +369,6 @@
           "requestId": null
         },
         {
-          "id": "whodunit",
-          "name": "Whodunit",
-          "subject": "Detectives and crime fiction",
-          "onPollSince": "2026-12-13",
-          "retired": false,
-          "requestId": null
-        },
-        {
           "id": "mind-games",
           "name": "Mind Games",
           "subject": "Psychology and the mind",
@@ -386,27 +378,23 @@
         }
       ],
       "poll": {
-        "key": "2026-12-15",
-        "closes": "2026-12-17",
-        "decides": "2026-12-19",
-        "options": [
-          {
-            "id": "mind-games"
-          }
-        ]
+        "key": "2026-12-17",
+        "closes": "2026-12-19",
+        "decides": "2026-12-20",
+        "options": []
       },
       "upcoming": [
-        {
-          "day": "2026-12-17",
-          "id": "whodunit",
-          "name": "Whodunit",
-          "how": "poll"
-        },
         {
           "day": "2026-12-19",
           "id": "mind-games",
           "name": "Mind Games",
-          "how": "leading"
+          "how": "poll"
+        },
+        {
+          "day": "2026-12-20",
+          "id": "high-seas",
+          "name": "High Seas",
+          "how": "queue"
         }
       ],
       "dropped": [
@@ -709,6 +697,12 @@
           "id": "the-great-outdoors",
           "name": "The Great Outdoors",
           "how": "poll"
+        },
+        {
+          "day": "2026-12-17",
+          "id": "whodunit",
+          "name": "Whodunit",
+          "how": "poll"
         }
       ],
       "requestsWaiting": [],
@@ -774,8 +768,8 @@
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 0
+      "need": 1
     }
   },
-  "totalNeed": 5
+  "totalNeed": 6
 }
