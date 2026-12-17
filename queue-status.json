@@ -340,9 +340,9 @@
       "roundsDir": "games/hamps/rounds",
       "today": "2026-12-17",
       "season": 12,
-      "queueCount": 4,
+      "queueCount": 5,
       "target": 5,
-      "fill": 1,
+      "fill": 0,
       "queue": [
         {
           "id": "high-seas",
@@ -375,13 +375,25 @@
           "onPollSince": "2026-12-15",
           "retired": false,
           "requestId": null
+        },
+        {
+          "id": "below-the-surface",
+          "name": "Below the Surface",
+          "subject": "The ocean and sea life",
+          "onPollSince": "2026-12-17",
+          "retired": false,
+          "requestId": null
         }
       ],
       "poll": {
         "key": "2026-12-17",
         "closes": "2026-12-19",
         "decides": "2026-12-20",
-        "options": []
+        "options": [
+          {
+            "id": "below-the-surface"
+          }
+        ]
       },
       "upcoming": [
         {
@@ -392,9 +404,9 @@
         },
         {
           "day": "2026-12-20",
-          "id": "high-seas",
-          "name": "High Seas",
-          "how": "queue"
+          "id": "below-the-surface",
+          "name": "Below the Surface",
+          "how": "leading"
         }
       ],
       "dropped": [
@@ -710,6 +722,7 @@
       "existingSubjects": [
         "All That Glitters (Gems and jewellery)",
         "Art Attack (Art and artists)",
+        "Below the Surface (The ocean and sea life)",
         "Best in Show (Dogs)",
         "Binge Worthy (Television of the streaming age)",
         "Bird Brains (Birds)",
@@ -768,8 +781,8 @@
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 1
+      "need": 0
     }
   },
-  "totalNeed": 6
+  "totalNeed": 5
 }
