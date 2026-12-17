@@ -1,0 +1,106 @@
+{
+  "id": "below-the-surface",
+  "name": "Below the Surface",
+  "subject": "The ocean and sea life",
+  "tagline": "Eleven questions on whales that sing, squid that glow and the deepest hole on Earth, from a school of fish to a ship with a red-capped captain. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🐋",
+  "theme": {
+    "font": "Fredoka One",
+    "accent": "#0369A1",
+    "accent2": "#0F766E",
+    "accentDark": "#7DD3FC",
+    "accent2Dark": "#5EEAD4"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which whale, famous for its long, haunting songs and its habit of leaping clear of the water, makes migrations of thousands of miles every year?",
+      "o": ["The humpback whale", "The sperm whale", "The orca", "The beluga"],
+      "a": 0,
+      "w": "The humpback whale, whose males sing complex songs that can last for twenty minutes and be heard from miles away.",
+      "more": "All the males in an area sing the same song, which changes gradually over a season, and sometimes a new tune spreads right across the ocean. Humpbacks travel up to 5,000 miles between cold feeding waters and warm breeding grounds. They were hunted almost to extinction, but the population has recovered strongly since a ban on commercial whaling in 1966."
+    },
+    {
+      "d": "easy",
+      "q": "Which elusive deep-sea creature, with eyes the size of dinner plates and two long feeding tentacles, was first filmed alive in its natural habitat in 2012?",
+      "o": ["The giant squid", "The colossal octopus", "The oarfish", "The anglerfish"],
+      "a": 0,
+      "w": "The giant squid, which can grow to more than ten metres long and has the largest eyes of any animal.",
+      "more": "For centuries it was known only from dead specimens washed up on beaches and from the stomachs of sperm whales, and it may have inspired the legend of the kraken. A Japanese team filmed one off the Ogasawara Islands in 2012, using a submersible and a lure. The huge eyes help it spot the glow from approaching whales in the dark."
+    },
+    {
+      "d": "easy",
+      "q": "What is a group of fish swimming together called?",
+      "o": ["A school", "A pod", "A colony", "A herd"],
+      "a": 0,
+      "w": "A school, or a shoal if the fish are simply gathered together and not swimming in time with each other.",
+      "more": "Fish swim in schools for protection, since it is harder for a predator to pick out one animal in a crowd, and also to find food and save energy. They coordinate their movements using their eyes and a sense organ called the lateral line, which detects vibrations in the water. A school of herring can stretch for several kilometres."
+    },
+    {
+      "d": "easy",
+      "q": "Which drifting sea creature, whose name has nothing to do with fish, has a bell-shaped body and trailing stinging tentacles?",
+      "o": ["The jellyfish", "The starfish", "The sea urchin", "The barnacle"],
+      "a": 0,
+      "w": "The jellyfish, which has no brain, heart or bones and is about 95 per cent water.",
+      "more": "Jellyfish have been around for more than 500 million years, long before the dinosaurs. They sting with specialised cells that fire tiny harpoons, and the box jellyfish of northern Australia is among the most venomous animals on Earth. One species, Turritopsis dohrnii, can revert to an earlier stage of its life cycle and has been called 'immortal'."
+    },
+    {
+      "d": "easy",
+      "q": "Which spotted giant is the biggest fish in the sea, a shark that feeds mostly on tiny plankton?",
+      "o": ["The whale shark", "The great white shark", "The basking shark", "The manta ray"],
+      "a": 0,
+      "w": "The whale shark, which can grow to about twelve metres long and weigh as much as twenty tonnes.",
+      "more": "It filters plankton and small fish from the water by swimming with its huge mouth open, and it poses no danger to people. The pattern of spots on each animal is unique, like a fingerprint, and researchers use it to identify individuals. The species is endangered, and it can live for more than seventy years."
+    },
+    {
+      "d": "medium",
+      "q": "Which trench near Guam contains Challenger Deep, the deepest known point in Earth's oceans, nearly 11 kilometres down?",
+      "o": ["The Mariana Trench", "The Puerto Rico Trench", "The Java Trench", "The Tonga Trench"],
+      "a": 0,
+      "w": "The Mariana Trench, where Challenger Deep is around 10,935 metres below the surface, deeper than Everest is high.",
+      "more": "Two men, Jacques Piccard and Don Walsh, reached the bottom in the bathyscaphe Trieste in 1960, and they spent only about twenty minutes there. The film director James Cameron made the first solo dive in 2012, and the explorer Victor Vescovo has dived there several times since. The pressure at the bottom is more than a thousand times that at the surface."
+    },
+    {
+      "d": "medium",
+      "q": "Which French explorer, in a red wool cap, filmed the oceans from his ship Calypso and helped invent the Aqua-Lung?",
+      "o": ["Jacques Cousteau", "Robert Ballard", "Sylvia Earle", "Jean-Michel Cousteau"],
+      "a": 0,
+      "w": "Jacques Cousteau, who developed the Aqua-Lung with the engineer Émile Gagnan in 1943.",
+      "more": "His film The Silent World won the Palme d'Or at Cannes in 1956 and an Oscar the following year, and his television series reached millions of viewers. He later became a campaigner for ocean protection. Calypso was a converted British minesweeper, and it sank in Singapore harbour in 1996 after being hit by a barge."
+    },
+    {
+      "d": "medium",
+      "q": "Which fish is born in a river, lives most of its adult life in the sea, and then returns upstream to the stream where it hatched to spawn?",
+      "o": ["The salmon", "The cod", "The tuna", "The herring"],
+      "a": 0,
+      "w": "The salmon, which finds its way home by a sense of smell that remembers the chemistry of its birth stream.",
+      "more": "Most Pacific salmon die soon after spawning, and their bodies feed bears, eagles and even the surrounding forest. Atlantic salmon, by contrast, can spawn more than once. Dams and pollution have blocked many of the rivers they once used, and wild runs have fallen sharply in many places."
+    },
+    {
+      "d": "hard",
+      "q": "In 1977 the research submersible Alvin discovered what on the deep seabed near the Galápagos, with communities of animals living without sunlight?",
+      "o": ["Hydrothermal vents", "Coral gardens", "Methane lakes", "Sunken forests"],
+      "a": 0,
+      "w": "Hydrothermal vents, chimneys on the seabed that spew superheated, mineral-rich water.",
+      "more": "Bacteria there make energy from chemicals such as hydrogen sulphide, in a process called chemosynthesis, and support giant tube worms, clams and shrimp. Until then, scientists had believed that all life depended on sunlight. The discovery has led some researchers to suggest that life may have begun at such vents, and might exist under the ice of moons such as Europa."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these ocean milestones in order, earliest first.",
+      "o": ["Jules Verne publishes Twenty Thousand Leagues Under the Sea", "Rachel Carson publishes The Sea Around Us", "Disney's The Little Mermaid is released", "The BBC's Blue Planet is first broadcast"],
+      "w": "Verne's novel in 1870, Carson's book in 1951, The Little Mermaid in 1989 and the BBC's Blue Planet in 2001.",
+      "more": "Carson's book, a lyrical account of the sea, was a best-seller that won the National Book Award and made her famous before Silent Spring. The Little Mermaid revived Disney's animation and is based on a story by Hans Christian Andersen. Blue Planet, narrated by David Attenborough, took four years to film."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these animals are fish? Select all that apply.",
+      "o": ["Moray eel", "Manta ray", "Pufferfish", "Starfish", "Cuttlefish", "Sea cucumber"],
+      "a": [0, 1, 2],
+      "w": "The moray eel, manta ray and pufferfish are all fish. The starfish is an echinoderm, the cuttlefish is a mollusc, and the sea cucumber is also an echinoderm.",
+      "more": "Rays and their relatives the sharks are cartilaginous fish, with skeletons of cartilage instead of bone, while eels and pufferfish are bony fish. Starfish are now often called sea stars precisely because they are not fish. Cuttlefish are related to squid and octopus and can change colour in an instant."
+    }
+  ]
+}
