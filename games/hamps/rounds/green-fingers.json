@@ -1,0 +1,167 @@
+{
+  "id": "green-fingers",
+  "name": "Green Fingers",
+  "subject": "Gardens and plants",
+  "tagline": "Eleven questions on petals, pollen and the plants that eat flies, from a lotus in a pond to the largest flower in the world. Starts easy, ends hard.",
+  "draft": true,
+  "emblem": "🌻",
+  "theme": {
+    "font": "Merienda",
+    "accent": "#15803D",
+    "accent2": "#BE185D",
+    "accentDark": "#86EFAC",
+    "accent2Dark": "#F9A8D4"
+  },
+  "questions": [
+    {
+      "d": "easy",
+      "q": "Which tall, golden-petalled flower, when young, turns its face to follow the sun across the sky?",
+      "o": [
+        "The sunflower",
+        "The daffodil",
+        "The dandelion",
+        "The foxglove"
+      ],
+      "a": 0,
+      "w": "The sunflower. Young buds track the sun from east to west during the day and swing back overnight, a movement called heliotropism.",
+      "more": "Once the flower matures, the stem stiffens and the head faces east for good, which warms it up early and attracts more bees. The seeds in the centre are arranged in spirals that follow the Fibonacci sequence. The plant is native to North America and was first grown by Native Americans for its seeds and oil."
+    },
+    {
+      "d": "easy",
+      "q": "Which carnivorous plant snaps its hinged leaves shut around the flies and other insects that touch it?",
+      "o": [
+        "The Venus flytrap",
+        "The pitcher plant",
+        "The sundew",
+        "The bladderwort"
+      ],
+      "a": 0,
+      "w": "The Venus flytrap, whose trap closes only if an insect touches the tiny hairs inside twice within about twenty seconds.",
+      "more": "This double trigger helps the plant avoid wasting energy on raindrops and bits of debris. After the trap closes, the leaf seals and digests the insect over about a week. In the wild, the flytrap grows naturally only in a small area of North and South Carolina, and is threatened by poaching and loss of habitat."
+    },
+    {
+      "d": "easy",
+      "q": "Which part of a plant takes up water and minerals from the soil?",
+      "o": [
+        "The roots",
+        "The leaves",
+        "The petals",
+        "The stem"
+      ],
+      "a": 0,
+      "w": "The roots, which also anchor the plant in the ground and, in some species, store food.",
+      "more": "Roots are covered in microscopic hairs that vastly increase the surface area for absorbing water. Many plants also have a partnership with fungi in the soil, which extend the roots' reach in exchange for sugars. A single rye plant was once measured as having more than 600 kilometres of roots."
+    },
+    {
+      "d": "easy",
+      "q": "Which common garden weed, named in French after a big cat, turns into a white puffball of seeds that drifts on the wind?",
+      "o": [
+        "The dandelion",
+        "The buttercup",
+        "The primrose",
+        "The marigold"
+      ],
+      "a": 0,
+      "w": "The dandelion, from the French dent-de-lion, 'lion's tooth', which refers to its jagged leaves.",
+      "more": "The whole plant is edible, from the leaves in salads to the roots, which have been roasted as a coffee substitute. Each seed has its own tiny parachute and can travel kilometres. Gardeners treat it as a weed, but its early flowers are an important source of food for bees in spring."
+    },
+    {
+      "d": "easy",
+      "q": "Which sacred flower, which rises clean and fragrant from muddy water, is a symbol of purity in Buddhism and Hinduism?",
+      "o": [
+        "The lotus",
+        "The lily",
+        "The orchid",
+        "The chrysanthemum"
+      ],
+      "a": 0,
+      "w": "The lotus, which opens in the morning and closes at night, and whose leaves repel water.",
+      "more": "The self-cleaning effect of its leaves, in which water rolls off and carries dirt with it, has been copied in paint and fabrics, and is known as the lotus effect. Its seeds can stay alive for centuries, and one germinated after about 1,300 years in a dry lake bed in China. The plant is the national flower of India."
+    },
+    {
+      "d": "medium",
+      "q": "Which London botanical garden, a UNESCO World Heritage Site, is home to the Palm House and one of the largest collections of living plants in the world?",
+      "o": [
+        "Kew Gardens",
+        "Hampton Court",
+        "The Chelsea Physic Garden",
+        "Hyde Park"
+      ],
+      "a": 0,
+      "w": "Kew Gardens, formally the Royal Botanic Gardens, which began as a royal estate in the 1700s.",
+      "more": "It holds about 50,000 living plants and millions of dried specimens, as well as the Millennium Seed Bank, which stores seeds of wild plants as an insurance against extinction. The Palm House was completed in 1848, and its iron-and-glass frame was inspired by shipbuilding. The garden played a role in moving rubber and quinine plants around the British Empire."
+    },
+    {
+      "d": "medium",
+      "q": "Which annual show, held each May in the grounds of a famous London hospital for army veterans since 1913, is the most celebrated flower show in the world?",
+      "o": [
+        "The Chelsea Flower Show",
+        "The Hampton Court Flower Show",
+        "The Floriade",
+        "The Great Pumpkin Festival"
+      ],
+      "a": 0,
+      "w": "The Chelsea Flower Show, run by the Royal Horticultural Society in the grounds of the Royal Hospital Chelsea.",
+      "more": "It attracts around 150,000 visitors and designers build elaborate show gardens, which can cost over a million pounds, in a matter of weeks. The Queen was a regular guest, and the show is a firm date in the English social calendar. Some plants are timed to flower at exactly the right week, which gardeners achieve by controlling their temperature."
+    },
+    {
+      "d": "medium",
+      "q": "Which parasitic plant of the tropical rainforests produces the largest single flower in the world, about a metre across, which smells of rotting meat?",
+      "o": [
+        "Rafflesia",
+        "The titan arum",
+        "The giant water lily",
+        "The sacred lotus"
+      ],
+      "a": 0,
+      "w": "Rafflesia, which has no leaves, roots or stem and lives entirely inside a host vine.",
+      "more": "The smell attracts flies, which pollinate it, and the flower lasts only a few days. It was named after Sir Stamford Raffles, who founded Singapore, and the botanist who found it with him. The titan arum, or corpse flower, is a close rival, but its 'flower' is a cluster of many tiny flowers on a tall spike."
+    },
+    {
+      "d": "hard",
+      "q": "Which Swedish botanist, in the 1700s, introduced the two-part Latin names, such as Homo sapiens, that are still used to classify living things?",
+      "o": [
+        "Carl Linnaeus",
+        "Charles Darwin",
+        "Alexander von Humboldt",
+        "Gregor Mendel"
+      ],
+      "a": 0,
+      "w": "Carl Linnaeus, whose system of binomial nomenclature was set out in his Species Plantarum of 1753.",
+      "more": "Before Linnaeus, species were named with long Latin descriptions, which were awkward to use. He also grouped living things into kingdoms, classes, orders, genera and species, a structure that scientists still use. He is known as the 'father of taxonomy', and he sent students round the world to collect plants."
+    },
+    {
+      "d": "hard",
+      "type": "order",
+      "q": "Put these garden landmarks in order, earliest first.",
+      "o": [
+        "André Le Nôtre begins the gardens at Versailles",
+        "Capability Brown becomes Master Gardener at Hampton Court",
+        "The Eden Project opens in Cornwall",
+        "Gardens by the Bay opens in Singapore"
+      ],
+      "w": "Versailles in 1661, Capability Brown's appointment in 1764, the Eden Project in 2001 and Gardens by the Bay in 2012.",
+      "more": "Le Nôtre created the formal style, with straight avenues and clipped hedges, that dominated Europe for a century. Brown earned his nickname because he told clients that their grounds had 'capabilities', and he replaced the formal style with sweeping, naturalistic parkland. The Eden Project was built in a former clay pit and has huge biomes, and Gardens by the Bay is known for its giant 'Supertrees'."
+    },
+    {
+      "d": "hard",
+      "type": "select",
+      "q": "Which of these are botanically fruits? Select all that apply.",
+      "o": [
+        "Aubergine",
+        "Cucumber",
+        "Courgette",
+        "Carrot",
+        "Potato",
+        "Celery"
+      ],
+      "a": [
+        0,
+        1,
+        2
+      ],
+      "w": "Aubergine, cucumber and courgette are fruits, since they develop from a flower's ovary and contain seeds. The carrot is a root, the potato is a tuber and celery is a stalk.",
+      "more": "In 1893, in the case Nix v. Hedden, the US Supreme Court ruled that the tomato was a vegetable for the purpose of import taxes, since it was eaten as one. Botanists also count peppers, pumpkins and avocados as fruits. The word 'vegetable' has no strict scientific meaning, but is a cooking term."
+    }
+  ]
+}
