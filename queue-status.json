@@ -340,9 +340,9 @@
       "roundsDir": "games/hamps/rounds",
       "today": "2026-12-19",
       "season": 12,
-      "queueCount": 4,
+      "queueCount": 5,
       "target": 5,
-      "fill": 1,
+      "fill": 0,
       "queue": [
         {
           "id": "high-seas",
@@ -375,13 +375,25 @@
           "onPollSince": "2026-12-17",
           "retired": false,
           "requestId": null
+        },
+        {
+          "id": "green-fingers",
+          "name": "Green Fingers",
+          "subject": "Gardens and plants",
+          "onPollSince": "2026-12-19",
+          "retired": false,
+          "requestId": null
         }
       ],
       "poll": {
         "key": "2026-12-19",
         "closes": "2026-12-20",
         "decides": "2026-12-22",
-        "options": []
+        "options": [
+          {
+            "id": "green-fingers"
+          }
+        ]
       },
       "upcoming": [
         {
@@ -392,9 +404,9 @@
         },
         {
           "day": "2026-12-22",
-          "id": "high-seas",
-          "name": "High Seas",
-          "how": "queue"
+          "id": "green-fingers",
+          "name": "Green Fingers",
+          "how": "leading"
         }
       ],
       "dropped": [
@@ -744,6 +756,7 @@
         "Gods and Monsters (Mythology)",
         "Going for Gold (The Olympics)",
         "Grape Expectations (Wine)",
+        "Green Fingers (Gardens and plants)",
         "High Seas (Ships, sailing and the sea)",
         "Kitchen Confidential (Food and drink)",
         "Laugh Track (Comedy)",
@@ -775,8 +788,8 @@
         "Wrapped Up (Candy bars, round two)",
         "Yo Ho Ho (Pirates)"
       ],
-      "need": 1
+      "need": 0
     }
   },
-  "totalNeed": 6
+  "totalNeed": 5
 }
